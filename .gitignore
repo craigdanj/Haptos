@@ -1,0 +1,5 @@
+# Downloaded tools and CAD working copies
+/tools/
+/work/
+/firmware/test/build/
+.DS_Store
