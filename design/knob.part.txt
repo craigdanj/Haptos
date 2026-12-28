@@ -1,0 +1,33 @@
+partdown 3
+part "Knob" {
+  material "PLA"
+  color "#f4efe4"
+  made by print(walls: 3, infill: 30, layer: 0.12 mm)
+  or made by turn then mill, material "6061-T6"
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param dia = 18 mm in 16..32 mm "Diameter"
+  param tall = 15 mm in 13..20 mm "Height"
+  param bore = 6.1 mm in 5.9..6.4 mm "Shaft hole"
+  // 1.6 for the D-shaped shaft of the patch knob, 5 for a round one.
+  param flat = 5 mm in 1.4..5 mm "Flat, from the center"
+  param flutes: count = 12 in 6..24 "Grip flutes"
+
+  sketch plan on xy {
+    outline = round(circle(d: dia) - spin(circle(d: 2.6 mm, center: [dia / 2 + 0.7 mm, 0]), count: flutes), 0.4 mm)
+  }
+  body = extrude(plan, tall)
+  soft_top = chamfer(edges(body.end, body.sides), 0.8 mm)
+  sketch nut_plan on body.start { room = circle(d: 13 mm) }
+  // Clears the nut on the panel.
+  nut_room = cut(nut_plan, depth: 4.6 mm)
+  sketch bore_plan on xy(tall - 3.4 mm) { shaft = circle(d: bore) & rect(20 mm, 20 mm, center: [0, flat - 10 mm]) }
+  shaft_hole = cut(bore_plan, depth: tall)
+  sketch line_plan on body.end { line = rect(1.6 mm, dia / 2 - 2 mm, center: [0, dia / 4]) }
+  // Engraved pointer, to fill with paint.
+  pointer = cut(line_plan, depth: 0.5 mm)
+  color pointer.floor "#c4683c"
+
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(body.end, at: [0, 0])
+}

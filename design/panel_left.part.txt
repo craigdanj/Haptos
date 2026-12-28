@@ -1,0 +1,81 @@
+partdown 3
+part "Left panel" {
+  material "PLA"
+  color "#2f5a4e"
+  made by print(walls: 4, infill: 40)
+  or made by machine, material "6061-T6"
+  or made by print(process: "SLS"), material "PA12"
+
+  param thick = 3 mm in 2.5..4 mm "Panel thickness"
+  param skirt_h = 8.3 mm in 5..8.6 mm "Front skirt depth"
+  param shaft_d = 7.3 mm in 7..8 mm "Knob shaft hole"
+
+  let cols = [-140 mm, -115 mm, -90 mm, -65 mm, -40 mm, -15 mm, 10 mm, 35 mm]
+  sketch plate_plan on xy { outline = rect(203.85 mm, 82.8 mm, center: [-52.075 mm, 41.4 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(203.85 mm, 3 mm, center: [-52.075 mm, 1.5 mm]) }
+  // Hides the key hinges and stiffens the front edge.
+  skirt = extrude(skirt_plan, skirt_h, down: true)
+  sketch rib_plan on xy(-thick) { rib = rect(199.0 mm, 1.8 mm, center: [-51.0 mm, 39.3 mm]) }
+  // why: without it, a hard lean between the buttons and knobs bends the panel too far.
+  rib = extrude(rib_plan, 6 mm, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.6 mm)
+
+  sketch switch_plan on plate.start {
+    cutouts = repeat(rect(14.05 mm, 14.05 mm), at: [[cols[0], 20 mm], [cols[1], 20 mm], [cols[2], 20 mm], [cols[3], 20 mm], [cols[4], 20 mm], [cols[5], 20 mm], [cols[6], 20 mm], [cols[7], 20 mm]])
+  }
+  // Mechanical key switches snap in here.
+  switch_holes = cut(switch_plan)
+  sketch clip_plan on xy(-1.5 mm) {
+    pockets = repeat(rect(17 mm, 17 mm), at: [[cols[0], 20 mm], [cols[1], 20 mm], [cols[2], 20 mm], [cols[3], 20 mm], [cols[4], 20 mm], [cols[5], 20 mm], [cols[6], 20 mm], [cols[7], 20 mm]])
+  }
+  // why: the switch clips only catch on a 1.5 mm plate.
+  clip_pockets = cut(clip_plan, depth: 5 mm)
+
+  knob_holes = hole(plate.start, at: [[cols[0], 58 mm], [cols[1], 58 mm], [cols[2], 58 mm], [cols[3], 58 mm], [cols[4], 58 mm], [cols[5], 58 mm], [cols[6], 58 mm], [cols[7], 58 mm]], d: shaft_d)
+  screw_holes = hole(plate.start, at: [[-147 mm, 33.5 mm], [-27.5 mm, 33.5 mm], [44 mm, 33.5 mm], [-147 mm, 77 mm], [-27.5 mm, 77 mm], [44 mm, 77 mm]], d: 3.4 mm)
+
+  sketch marks_plan on plate.start {
+    ticks = repeat(turn(spin(rect(1.6 mm, 0.8 mm, center: [11.4 mm, 0]), count: 11, step: 27 deg), -45 deg), at: [[cols[0], 58 mm], [cols[1], 58 mm], [cols[2], 58 mm], [cols[3], 58 mm], [cols[4], 58 mm], [cols[5], 58 mm], [cols[6], 58 mm], [cols[7], 58 mm]])
+    n1 = text("1", height: 4.5 mm, font: bold, at: [cols[0], 32.5 mm], align: center)
+    n2 = text("2", height: 4.5 mm, font: bold, at: [cols[1], 32.5 mm], align: center)
+    n3 = text("3", height: 4.5 mm, font: bold, at: [cols[2], 32.5 mm], align: center)
+    n4 = text("4", height: 4.5 mm, font: bold, at: [cols[3], 32.5 mm], align: center)
+    n5 = text("5", height: 4.5 mm, font: bold, at: [cols[4], 32.5 mm], align: center)
+    n6 = text("6", height: 4.5 mm, font: bold, at: [cols[5], 32.5 mm], align: center)
+    n7 = text("7", height: 4.5 mm, font: bold, at: [cols[6], 32.5 mm], align: center)
+    n8 = text("8", height: 4.5 mm, font: bold, at: [cols[7], 32.5 mm], align: center)
+  }
+  // Engraved, so the marks can be filled with paint.
+  marks = cut(marks_plan, depth: 0.4 mm)
+  color marks.floor "#efe4cc"
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(screw_holes, at: plate.start)
+  frame b0 = place(origin: [-140 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b1 = place(origin: [-115 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b2 = place(origin: [-90 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b3 = place(origin: [-65 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b4 = place(origin: [-40 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b5 = place(origin: [-15 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b6 = place(origin: [10 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b7 = place(origin: [35 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame p0 = place(origin: [-140 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k0 = place(origin: [-140 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p1 = place(origin: [-115 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k1 = place(origin: [-115 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p2 = place(origin: [-90 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k2 = place(origin: [-90 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p3 = place(origin: [-65 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k3 = place(origin: [-65 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p4 = place(origin: [-40 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k4 = place(origin: [-40 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p5 = place(origin: [-15 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k5 = place(origin: [-15 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p6 = place(origin: [10 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k6 = place(origin: [10 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p7 = place(origin: [35 mm, 58 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k7 = place(origin: [35 mm, 58 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [0, 0])
+}

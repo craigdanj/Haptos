@@ -1,0 +1,10 @@
+partdown 3
+part "Rubber foot" {
+  material "Silicone rubber" (density: 1150 kg/m3)
+  color "#3a3a3c"
+  bought
+  designation "Self-adhesive rubber foot 12 x 3.5 mm"
+  sketch half on xz { half = polygon([[0, -0.8 mm], [6 mm, -0.8 mm], [5.4 mm, 2.7 mm], [0, 2.7 mm]]) }
+  foot = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

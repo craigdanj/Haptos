@@ -1,0 +1,13 @@
+partdown 3
+part "Hall sensor" {
+  material "Epoxy" (density: 1800 kg/m3)
+  color "#2a2c30"
+  bought
+  designation "SS49E linear Hall sensor, TO-92"
+  sketch plan on xy { body = rect(4.1 mm, 3 mm) }
+  body = extrude(plan, 1.55 mm)
+  sketch leg_plan on xy(0.5 mm) { legs = repeat(rect(0.45 mm, 5 mm), at: [[-1.27 mm, 3.5 mm], [0, 3.5 mm], [1.27 mm, 3.5 mm]]) }
+  legs = extrude(leg_plan, 0.4 mm)
+  color legs "#c9ccd1"
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

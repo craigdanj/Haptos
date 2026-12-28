@@ -1,0 +1,50 @@
+partdown 3
+part "Sensor rail" {
+  material "PLA"
+  color "#b9ad96"
+  made by print(walls: 3, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+
+  param side: count = 0 in 0..1 "Half (left=0, right=1)"
+  // why: sets the gap from sensor to magnet, about 6 mm at rest and 2.5 mm pressed.
+  param top_z = 13.9 mm in 12..14.5 mm "Top above the case floor"
+
+  let ox = [-150 mm, -10 mm][side]
+  let a = [-149.5 mm, -9.7 mm][side]
+  let b = [-10.3 mm, 149.5 mm][side]
+  // The last sensor is only on the right half. On the left it repeats the first.
+  let last = [5.867 mm, 145.867 mm][side]
+
+  sketch bar_plan on xy(3 mm) { bar = rect(b - a, 11 mm, center: [(a + b) / 2, -36.5 mm]) }
+  bar = extrude(bar_plan, top_z - 3 mm)
+
+  sketch pocket_plan on bar.top {
+    seats = repeat(rect(4.4 mm, 3.3 mm), at: [[ox + 5.867 mm, -38 mm], [ox + 17.933 mm, -38 mm], [ox + 30 mm, -38 mm], [ox + 42.067 mm, -38 mm], [ox + 54.133 mm, -38 mm], [ox + 65.35 mm, -38 mm], [ox + 76.9 mm, -38 mm], [ox + 88.45 mm, -38 mm], [ox + 100 mm, -38 mm], [ox + 111.55 mm, -38 mm], [ox + 123.1 mm, -38 mm], [ox + 134.65 mm, -38 mm], [ox + last, -38 mm]])
+  }
+  // Each Hall sensor lies flat here, printed side up, under its key's magnet.
+  pockets = cut(pocket_plan, depth: 1.6 mm)
+  sketch leg_plan on bar.top {
+    legs = repeat(rect(4.4 mm, 6 mm), at: [[ox + 5.867 mm, -33.6 mm], [ox + 17.933 mm, -33.6 mm], [ox + 30 mm, -33.6 mm], [ox + 42.067 mm, -33.6 mm], [ox + 54.133 mm, -33.6 mm], [ox + 65.35 mm, -33.6 mm], [ox + 76.9 mm, -33.6 mm], [ox + 88.45 mm, -33.6 mm], [ox + 100 mm, -33.6 mm], [ox + 111.55 mm, -33.6 mm], [ox + 123.1 mm, -33.6 mm], [ox + 134.65 mm, -33.6 mm], [ox + last, -33.6 mm]])
+  }
+  // Channels that take the sensor legs to the back of the rail.
+  leg_slots = cut(leg_plan, depth: 1.2 mm)
+
+  inserts = hole(bar.bottom, at: [[ox + 23.97 mm, 36.5 mm], [ox + 117.33 mm, 36.5 mm]], d: 4 mm, depth: 7 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_seats = axis(inserts, at: bar.bottom)
+  frame sensor_0 = place(origin: [ox + 5.867 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_1 = place(origin: [ox + 17.933 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_2 = place(origin: [ox + 30 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_3 = place(origin: [ox + 42.067 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_4 = place(origin: [ox + 54.133 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_5 = place(origin: [ox + 65.35 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_6 = place(origin: [ox + 76.9 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_7 = place(origin: [ox + 88.45 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_8 = place(origin: [ox + 100 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_9 = place(origin: [ox + 111.55 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_10 = place(origin: [ox + 123.1 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_11 = place(origin: [ox + 134.65 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame sensor_12 = place(origin: [ox + 145.867 mm, -38 mm, top_z - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(bar.bottom, at: [0, 0])
+}

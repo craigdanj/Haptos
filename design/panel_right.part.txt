@@ -1,0 +1,61 @@
+partdown 3
+part "Right panel" {
+  material "PLA"
+  color "#2f5a4e"
+  made by print(walls: 4, infill: 40)
+  or made by machine, material "6061-T6"
+  or made by print(process: "SLS"), material "PA12"
+
+  param thick = 3 mm in 2.8..4 mm "Panel thickness"
+  param skirt_h = 8.3 mm in 5..8.6 mm "Front skirt depth"
+  param shaft_d = 7.3 mm in 7..8 mm "Knob shaft hole"
+
+  sketch plate_plan on xy { outline = rect(103.85 mm, 82.8 mm, center: [102.075 mm, 41.4 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(103.85 mm, 3 mm, center: [102.075 mm, 1.5 mm]) }
+  skirt = extrude(skirt_plan, skirt_h, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.6 mm)
+
+  // rough: sized for a common 1.3 inch SH1106 module, 35.4 x 33.5 mm. Measure yours, since makers differ.
+  sketch frame_plan on xy(-thick) {
+    ring = rect(39.6 mm, 37.6 mm, center: [84 mm, 50 mm]) - rect(36 mm, 34.1 mm, center: [84 mm, 50 mm])
+  }
+  // Holds the screen module square.
+  screen_frame = extrude(frame_plan, 2.4 mm, down: true)
+  sketch window_plan on plate.start { window = rect(31 mm, 17 mm, center: [84 mm, 50 mm]) }
+  window = cut(window_plan)
+  window_bevel = chamfer(edges(window, plate.start), 0.9 mm)
+  sketch glass_plan on xy(-1.3 mm) { glass = rect(35.6 mm, 24 mm, center: [84 mm, 50 mm]) }
+  // The glass sinks in, so the screen sits near the surface.
+  glass_recess = cut(glass_plan, depth: 1.7 mm)
+
+  sketch switch_plan on plate.start { cutouts = repeat(rect(14.05 mm, 14.05 mm), at: [[113 mm, 20 mm], [138 mm, 20 mm]]) }
+  switch_holes = cut(switch_plan)
+  sketch clip_plan on xy(-1.5 mm) { pockets = repeat(rect(17 mm, 17 mm), at: [[113 mm, 20 mm], [138 mm, 20 mm]]) }
+  // why: the switch clips only catch on a 1.5 mm plate.
+  clip_pockets = cut(clip_plan, depth: 5 mm)
+
+  knob_hole = hole(plate.start, at: [125.5 mm, 53 mm], d: shaft_d)
+  screw_holes = hole(plate.start, at: [[56 mm, 33.5 mm], [147 mm, 33.5 mm], [56 mm, 77 mm], [147 mm, 77 mm]], d: 3.4 mm)
+
+  sketch marks_plan on plate.start {
+    ring = circle(d: 31 mm, center: [125.5 mm, 53 mm]) - circle(d: 29.6 mm, center: [125.5 mm, 53 mm])
+    patch = text("PATCH", height: 3.6 mm, font: bold, at: [125.5 mm, 73.5 mm], align: center)
+    minus = rect(3.6 mm, 0.9 mm, center: [113 mm, 33.6 mm])
+    octave = text("OCTAVE", height: 2.6 mm, font: bold, at: [125.5 mm, 32.3 mm], align: center)
+    plus = rect(3.6 mm, 0.9 mm, center: [138 mm, 33.6 mm]) + rect(0.9 mm, 3.6 mm, center: [138 mm, 33.6 mm])
+  }
+  // Engraved, so the marks can be filled with paint.
+  marks = cut(marks_plan, depth: 0.4 mm)
+  color marks.floor "#efe4cc"
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(screw_holes, at: plate.start)
+  frame b8 = place(origin: [113 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame b9 = place(origin: [138 mm, 20 mm, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame encoder_seat = place(origin: [125.5 mm, 53 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame dial = place(origin: [125.5 mm, 53 mm, 1.2 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame screen_seat = place(origin: [84 mm, 50 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [0, 0])
+}

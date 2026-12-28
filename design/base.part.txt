@@ -1,0 +1,178 @@
+partdown 3
+part "Base" {
+  material "PLA"
+  color "#d9cdb8"
+  made by print(walls: 3, infill: 20)
+  or made by print(process: "SLS"), material "PA12"
+  or made by injection_mold, material "ABS"
+
+  param side: count = 0 in 0..1 "Half (left=0, right=1)"
+  param floor_t = 3 mm in 2.4..4 mm "Floor thickness"
+  // why: low enough to tip a key in over it, so its hook reaches under the post.
+  param rail_h = 21 mm in 18..21.5 mm "Front rail height"
+  param felt_gap = 1.5 mm in 1..2.5 mm "Felt under a pressed key"
+
+  // why: split between a B and a C, where no black key crosses, and it fits a 220 mm bed.
+  let x0 = [-154 mm, -10 mm][side]
+  let x1 = [-10 mm, 154 mm][side]
+  let long = x1 - x0
+  let wall_x = [-154 mm, 151 mm][side]
+  let sgn = [-1, 1][side]
+  // The left end of this half's octave.
+  let ox = [-150 mm, -10 mm][side]
+  let whites = [7, 8][side]
+  let hinge_l = [5.867 mm, 17.933 mm, 30 mm, 42.067 mm, 54.133 mm, 65.35 mm, 76.9 mm, 88.45 mm, 100 mm, 111.55 mm, 123.1 mm, 134.65 mm]
+
+  sketch floor_plan on xy { outline = rect(long, 184 mm, center: [(x0 + x1) / 2, -12 mm]) }
+  floor = extrude(floor_plan, floor_t)
+
+  sketch front_rail_plan on xy { rail = rect(long, 3 mm, center: [(x0 + x1) / 2, -102.5 mm]) }
+  // Shields the key fronts.
+  front_rail = extrude(front_rail_plan, rail_h)
+  soft_rail = fillet(edges(front_rail.top, front_rail.front), 1.5 mm)
+
+  sketch side_wall_view on yz(wall_x) {
+    outline = polygon([[-102 mm, 0], [-102 mm, 20 mm], [-96 mm, 30 mm], [3 mm, 30 mm], [3 mm, 58 mm], [80 mm, 58 mm], [80 mm, 0]])
+  }
+  // Carries the end cheek and the panel's edge.
+  side_wall = extrude(side_wall_view, 3 mm)
+
+  sketch back_wall_view on xz(-80 mm) {
+    wall = rect(long, 58 mm, center: [(x0 + x1) / 2, 29 mm])
+    // The USB cable plugs in through here. It falls in the right half only.
+    usb_slot = rect(13 mm, 9 mm, center: [100 mm, 15.5 mm], corner: 2 mm)
+    outline = wall - usb_slot
+  }
+  back_wall = extrude(back_wall_view, 3 mm)
+
+  sketch spine_plan on xy { wall = rect(long, 3 mm, center: [(x0 + x1) / 2, 25.5 mm]) }
+  // Stiffens the long floor and shields the boards from the keys.
+  spine = extrude(spine_plan, 34 mm)
+
+  let prop_x = [[-127.5 mm, -77.5 mm, -52.5 mm, -27.5 mm], [22.5 mm, 50 mm, 95 mm, 95 mm]][side]
+  sketch props_plan on xy {
+    prop = repeat(rect(8 mm, 3 mm), at: [[prop_x[0], 25.5 mm], [prop_x[1], 25.5 mm], [prop_x[2], 25.5 mm], [prop_x[3], 25.5 mm]])
+  }
+  // Hold the panel up right behind the buttons, where fingers push.
+  props = extrude(props_plan, 58 mm)
+
+  let boss_x = [[-147 mm, -27.5 mm, -27.5 mm], [44 mm, 56 mm, 147 mm]][side]
+  sketch boss_plan on xy {
+    low = repeat(circle(d: 9 mm), at: [[boss_x[0], 31.2 mm], [boss_x[1], 31.2 mm], [boss_x[2], 31.2 mm]])
+    high = repeat(circle(d: 9 mm), at: [[boss_x[0], 74 mm], [boss_x[1], 74 mm], [boss_x[2], 74 mm]])
+  }
+  // The panel screws into these.
+  bosses = extrude(boss_plan, 58 mm)
+
+  sketch comb_plan on xy {
+    ribs = repeat(rect(2.6 mm, 17.5 mm), at: [[ox + 11.9 mm, 15.75 mm], [ox + 23.97 mm, 15.75 mm], [ox + 36.03 mm, 15.75 mm], [ox + 48.1 mm, 15.75 mm], [ox + 59.74 mm, 15.75 mm], [ox + 71.13 mm, 15.75 mm], [ox + 82.68 mm, 15.75 mm], [ox + 94.23 mm, 15.75 mm], [ox + 105.78 mm, 15.75 mm], [ox + 117.33 mm, 15.75 mm], [ox + 128.88 mm, 15.75 mm]])
+    first = rect([2.6 mm, 1.5 mm][side], 17.5 mm, center: [ox + [0.2 mm, 0.75 mm][side], 15.75 mm])
+    last = rect([0.95 mm, 2.6 mm][side], 17.5 mm, center: [ox + [139.525 mm, 140.26 mm][side], 15.75 mm])
+    extra = rect(2.6 mm, 17.5 mm, center: [ox + [128.88 mm, 151.5 mm][side], 15.75 mm])
+  }
+  // One rib between every two keys: they carry the rod and keep keys apart.
+  comb = extrude(comb_plan, 28 mm)
+
+  sketch spring_bar_plan on xy { bar = rect(long, 10 mm, center: [(x0 + x1) / 2, -20 mm]) }
+  spring_bar = extrude(spring_bar_plan, 11 mm)
+
+  // Stops a white key at the bottom, guides it, and catches its hook.
+  sketch white_post_view on yz(ox + 2.45 mm) {
+    post = polygon([[-82 mm, 1 mm], [-82 mm, 22.6 mm - felt_gap], [-89 mm, 22.6 mm - felt_gap], [-89 mm, 18.3 mm], [-86 mm, 15.3 mm], [-86 mm, 1 mm]])
+  }
+  white_post = extrude(white_post_view, 15.1 mm)
+  white_posts = repeat(white_post, count: whites, by: [20 mm, 0, 0])
+
+  // The same for a black key.
+  sketch black_post_view on yz(ox + 14.283 mm) {
+    post = polygon([[-43 mm, 1 mm], [-43 mm, 25.3 mm - felt_gap], [-51.4 mm, 25.3 mm - felt_gap], [-51.4 mm, 20.8 mm], [-48.4 mm, 17.8 mm], [-48.4 mm, 1 mm]])
+  }
+  black_post = extrude(black_post_view, 7.3 mm)
+  black_posts = repeat(black_post, at: [[0, 0, 0], [24.134 mm, 0, 0], [58.967 mm, 0, 0], [82.067 mm, 0, 0], [105.167 mm, 0, 0]])
+
+  let seam_x = -10 mm + sgn * 2 mm
+  sketch seam_plan on xy {
+    front_flange = rect(4 mm, 22 mm, center: [seam_x, -65 mm])
+    mid_flange = rect(4 mm, 17 mm, center: [seam_x, -3.5 mm])
+  }
+  // The two halves bolt together here.
+  seam_low = extrude(seam_plan, 11 mm)
+  sketch seam_back_plan on xy { flange = rect(4 mm, 34 mm, center: [seam_x, 49 mm]) }
+  seam_back = extrude(seam_back_plan, 20 mm)
+
+  let pad_x = wall_x + [5.5 mm, -2.5 mm][side]
+  sketch cheek_low_plan on xy { pads = repeat(rect(5.2 mm, 9 mm), at: [[pad_x, -75 mm], [pad_x, 0 mm]]) }
+  // Depth for the inserts that hold the end cheeks.
+  cheek_low = extrude(cheek_low_plan, 12.5 mm)
+  sketch cheek_high_plan on xy { pad = rect(5.2 mm, 9 mm, center: [pad_x, 60 mm]) }
+  cheek_high = extrude(cheek_high_plan, 35 mm)
+
+  let board_x = [-70 mm, 100 mm][side]
+  sketch standoff_plan on xy { posts = repeat(circle(d: 6 mm), at: grid(center: [board_x, 55 mm], count: [2, 2], step: [56 mm, 36 mm])) }
+  // Lift the circuit board clear of its solder joints.
+  standoffs = extrude(standoff_plan, 8 mm)
+  board_screws = hole(standoffs.end, at: grid(center: [board_x, 55 mm], count: [2, 2], step: [56 mm, 36 mm]), d: 1.7 mm, depth: 6.5 mm)
+
+  // The slope the panel lies on, 8 degrees.
+  sketch slope_view on yz { above = polygon([[1 mm, 43.392 mm], [90 mm, 55.9 mm], [90 mm, 90 mm], [1 mm, 90 mm]]) }
+  slope = cut(slope_view)
+
+  frame panel_under = place(origin: [0, -1.5825 mm, 43.0292 mm], z: [0, -0.139173, 0.990268], x: [1, 0, 0])
+  panel_inserts = hole(panel_under, at: [[[-147 mm, 33.5 mm], [-27.5 mm, 33.5 mm], [-147 mm, 77 mm], [-27.5 mm, 77 mm]], [[44 mm, 33.5 mm], [56 mm, 33.5 mm], [147 mm, 33.5 mm], [44 mm, 77 mm], [56 mm, 77 mm], [147 mm, 77 mm]]][side], d: 4 mm, depth: 7 mm)
+
+  frame rod_end = place(origin: [wall_x, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  // The rod slides in from either end, before the cheeks go on.
+  rod_line = hole(rod_end, at: [0, 0], d: 3.4 mm)
+
+  frame cheek_face = place(origin: [sgn * 154 mm, 0, 0], z: [sgn, 0, 0], x: [0, 1, 0])
+  cheek_inserts = hole(cheek_face, at: [[-75 mm, sgn * 8 mm], [0, sgn * 8 mm], [60 mm, sgn * 30 mm]], d: 4 mm, depth: 7 mm)
+
+  spring_seats = hole(spring_bar.end, at: [[[ox + hinge_l[0], -20 mm], [ox + hinge_l[1], -20 mm], [ox + hinge_l[2], -20 mm], [ox + hinge_l[3], -20 mm], [ox + hinge_l[4], -20 mm], [ox + hinge_l[5], -20 mm], [ox + hinge_l[6], -20 mm], [ox + hinge_l[7], -20 mm], [ox + hinge_l[8], -20 mm], [ox + hinge_l[9], -20 mm], [ox + hinge_l[10], -20 mm], [ox + hinge_l[11], -20 mm]], [[ox + hinge_l[0], -20 mm], [ox + hinge_l[1], -20 mm], [ox + hinge_l[2], -20 mm], [ox + hinge_l[3], -20 mm], [ox + hinge_l[4], -20 mm], [ox + hinge_l[5], -20 mm], [ox + hinge_l[6], -20 mm], [ox + hinge_l[7], -20 mm], [ox + hinge_l[8], -20 mm], [ox + hinge_l[9], -20 mm], [ox + hinge_l[10], -20 mm], [ox + hinge_l[11], -20 mm], [ox + 145.867 mm, -20 mm]]][side], d: 5.8 mm, depth: 2 mm)
+
+  frame seam_face = place(origin: [-10 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  sketch bolt_plan on yz(-4 mm) { bolts = repeat(circle(d: 3.4 mm), at: [[-65 mm, 7 mm], [-3.5 mm, 7 mm], [40 mm, 12 mm], [58 mm, 12 mm]]) }
+  bolt_holes = cut(bolt_plan, depth: 12 mm)
+
+  // Screws come up from below into the sensor rails.
+  rail_screws = hole(floor.bottom, at: [[ox + 23.97 mm, 36.5 mm], [ox + 117.33 mm, 36.5 mm]], d: 3.4 mm, countersink_d: 6.2 mm)
+  feet = hole(floor.bottom, at: [[[-141 mm, 91 mm], [-24 mm, 91 mm], [-141 mm, -66 mm], [-24 mm, -66 mm]], [[10 mm, 91 mm], [141 mm, 91 mm], [10 mm, -66 mm], [141 mm, -66 mm]]][side], d: 13 mm, depth: 0.8 mm)
+
+  // Wires pass from the keys to the boards.
+  let gate = [-154 mm, -10 mm][side]
+  sketch gate_plan on xz(-23 mm) { gates = repeat(rect(8 mm, 8 mm), at: [[gate + 34 mm, 7 mm], [gate + 80.9 mm, 7 mm], [gate + 115.5 mm, 7 mm]]) }
+  wire_gates = cut(gate_plan, depth: 5 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame home_side = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame panel_seat = place(origin: [0, -2 mm, 46 mm], z: [0, -0.139173, 0.990268], x: [1, 0, 0])
+  frame board_seat = place(origin: [board_x, 55 mm, 8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame spring_floors = axis(spring_seats, at: spring_bar.end)
+  frame foot_seats = axis(feet, at: floor.bottom)
+  frame rail_heads = axis(rail_screws, at: floor.bottom)
+  // The keys turn here.
+  frame n0 = place(origin: [ox + 5.867 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n1 = place(origin: [ox + 17.933 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n2 = place(origin: [ox + 30 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n3 = place(origin: [ox + 42.067 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n4 = place(origin: [ox + 54.133 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n5 = place(origin: [ox + 65.35 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n6 = place(origin: [ox + 76.9 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n7 = place(origin: [ox + 88.45 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n8 = place(origin: [ox + 100 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n9 = place(origin: [ox + 111.55 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n10 = place(origin: [ox + 123.1 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n11 = place(origin: [ox + 134.65 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame n12 = place(origin: [ox + 145.867 mm, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame bolt_a = place(origin: [-14 mm, -65 mm, 7 mm], z: [-1, 0, 0], x: [0, 1, 0])
+  frame bolt_b = place(origin: [-14 mm, -3.5 mm, 7 mm], z: [-1, 0, 0], x: [0, 1, 0])
+  frame bolt_c = place(origin: [-14 mm, 40 mm, 12 mm], z: [-1, 0, 0], x: [0, 1, 0])
+  frame bolt_d = place(origin: [-14 mm, 58 mm, 12 mm], z: [-1, 0, 0], x: [0, 1, 0])
+  frame nut_a = place(origin: [-6 mm, -65 mm, 7 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame nut_b = place(origin: [-6 mm, -3.5 mm, 7 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame nut_c = place(origin: [-6 mm, 40 mm, 12 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame nut_d = place(origin: [-6 mm, 58 mm, 12 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame rod_mid = place(origin: [0, 14 mm, 22 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame panel_mouths = axis(panel_inserts, at: slope)
+  frame cheek_mouths = axis(cheek_inserts, at: side_wall.near([sgn * 154 mm, 0, 10 mm]))
+  frame print_bed = place(floor.bottom, at: [0, 0])
+}

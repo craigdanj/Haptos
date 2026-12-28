@@ -1,0 +1,23 @@
+partdown 3
+part "End cheek" {
+  material "PLA"
+  color "#c4683c"
+  made by print(walls: 3, infill: 15)
+  or made by cnc_router, material "Walnut" (density: 640 kg/m3)
+  or made by laser then glue, material "Plywood" (density: 650 kg/m3)
+
+  param thick = 10 mm in 8..16 mm "Thickness"
+  param key_guard = 37 mm in 34..42 mm "Height beside the keys"
+
+  sketch side_view on yz(-154 mm - thick) {
+    outline = polygon([[-106 mm, 0], [83 mm, 0], [83 mm, 61 mm], [-3 mm, 49 mm], [-24 mm, key_guard], [-106 mm, key_guard]], corner: [5 mm, 5 mm, 9 mm, 22 mm, 22 mm, 12 mm])
+  }
+  body = extrude(side_view, thick)
+  // Rounded where hands touch it.
+  soft_edge = fillet(edges(body.start, body.sides), 3 mm)
+  screw_holes = hole(body.start, at: [[75 mm, 8 mm], [0, 8 mm], [-60 mm, 30 mm]], d: 3.4 mm, counterbore_d: 6.4 mm, counterbore_depth: 4 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [0, 1, 0])
+  frame screw_seats = axis(screw_holes, at: body.start)
+  frame print_bed = place(body.end, at: [0, 0])
+}

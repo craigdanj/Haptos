@@ -1,0 +1,28 @@
+partdown 3
+part "Button cap" {
+  material "PLA"
+  color "#e3a63a"
+  made by print(walls: 3, infill: 30, layer: 0.12 mm)
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param size = 18 mm in 16..19 mm "Cap size"
+  // why: fits the cross stem of Cherry MX style switches, tight enough to grip.
+  param cross = 4.1 mm in 4..4.3 mm "Stem cross"
+
+  sketch low on xy { outline = rect(size, size, corner: 2 mm) }
+  sketch high on xy(7.2 mm) { outline = rect(size - 2.4 mm, size - 2.4 mm, corner: 2 mm) }
+  body = loft([low, high])
+  sketch inner_low on xy { outline = rect(size - 2.8 mm, size - 2.8 mm, corner: 1 mm) }
+  sketch inner_high on xy(5.6 mm) { outline = rect(size - 4.6 mm, size - 4.6 mm, corner: 1 mm) }
+  // Room for the switch.
+  hollow = cut(loft: [inner_low, inner_high])
+  soft_top = chamfer(edges(body.end, body.sides), 0.6 mm)
+  sketch post_plan on xy(1.9 mm) { post = circle(d: 5.6 mm) }
+  post = extrude(post_plan, 4 mm)
+  sketch cross_plan on post.start { cross = rect(cross, 1.32 mm) + rect(1.32 mm, cross) }
+  // Grips the switch stem.
+  socket = cut(cross_plan, depth: 3.75 mm)
+
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(body.end, at: [0, 0])
+}

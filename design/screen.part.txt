@@ -1,0 +1,22 @@
+partdown 3
+part "Screen" {
+  material "FR4" (density: 1850 kg/m3)
+  color "#1f3f6b"
+  bought
+  designation "1.3 inch OLED module, 128 x 64, I2C, SH1106"
+  sketch board_plan on xy { board = rect(35.4 mm, 33.5 mm) - repeat(circle(d: 3 mm), at: [[-15.2 mm, 14.2 mm], [15.2 mm, 14.2 mm], [-15.2 mm, -14.2 mm], [15.2 mm, -14.2 mm]]) }
+  board = extrude(board_plan, 1.6 mm, down: true)
+  sketch glass_plan on xy { glass = rect(34.5 mm, 23 mm) }
+  glass = extrude(glass_plan, 1.5 mm)
+  color glass "#0c1118"
+  color glass.end "#0c1118"
+  sketch words_plan on xy(1.5 mm) {
+    a = text("01", height: 7 mm, font: bold, at: [-12 mm, -0.5 mm])
+    b = text("WARM TINE", height: 2.6 mm, font: sans, at: [-12 mm, -5.6 mm])
+  }
+  // Stands for what the lit screen shows.
+  words = extrude(words_plan, 0.1 mm)
+  color words "#a8e6dc"
+  color words.end "#a8e6dc"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

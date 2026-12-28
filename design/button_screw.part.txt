@@ -1,0 +1,17 @@
+partdown 3
+part "Button head screw" {
+  material "304 stainless"
+  color "#c2c6cb"
+  bought
+  designation "ISO 7380 M3 x {length:mm}"
+  param length = 8 mm in 6..16 mm "Length"
+  sketch half on xz { half = path([0, 0], line([2.85 mm, 0]), line([2.85 mm, 0.4 mm]), arc([1.2 mm, 1.65 mm], radius: 2.4 mm, way: ccw), line([0, 1.65 mm])) }
+  head = revolve(half, axis: y)
+  sketch shank_plan on xy { shank = circle(d: 3 mm) }
+  shank = extrude(shank_plan, length, down: true)
+  sketch hex_plan on xy(1.65 mm) { hex = ngon(6, across: 2 mm) }
+  hex = cut(hex_plan, depth: 1 mm)
+  // Lies this far above the head's underside, to match the pocket's depth.
+  param sunk = 1.2 mm in 0..5 mm "Counterbore depth"
+  frame seat = place(origin: [0, 0, sunk], z: [0, 0, 1], x: [1, 0, 0])
+}

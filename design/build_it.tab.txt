@@ -1,0 +1,3636 @@
+{
+ "title": "Build it",
+ "about": "Print or order the parts, wire them and put them together",
+ "show": "build",
+ "format": "4.160",
+ "buy": [
+  {
+   "name": "{material} filament, sand",
+   "parts": [
+    "base.part",
+    "sensor_rail.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} filament, dark green",
+   "parts": [
+    "panel_left.part",
+    "panel_right.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} filament, ivory",
+   "parts": [
+    "white_key.part",
+    "knob.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} filament, black",
+   "parts": [
+    "black_key.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} filament, burnt orange",
+   "parts": [
+    "cheek.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "{material} filament, amber",
+   "parts": [
+    "button_cap.part"
+   ],
+   "note": "About {parts.mass as mass}, for: {parts}. Not needed if a service prints them.",
+   "inputs": [
+    "material = PLA or PETG or ABS"
+   ]
+  },
+  {
+   "name": "3.3 V regulator board (AMS1117-3.3)",
+   "note": "Powers the 25 sensors, which can need more than the Teensy’s own 3.3 V pin should give",
+   "count": 1
+  },
+  {
+   "name": "Capacitor, 10 µF",
+   "count": 1
+  },
+  {
+   "name": "Hookup wire, 28 AWG stranded",
+   "note": "About 25 m in all, in red, black and four or more other colors"
+  },
+  {
+   "name": "Male pin header strip, 2.54 mm",
+   "note": "Often comes with the boards"
+  },
+  {
+   "name": "Self-adhesive felt, 1.5 mm thick",
+   "note": "A5 piece, for the key posts"
+  },
+  {
+   "name": "Self-adhesive felt, 1 mm thick",
+   "note": "A5 piece, for the key hooks"
+  },
+  {
+   "name": "Heat-shrink tubing, 1.5 to 3 mm"
+  },
+  {
+   "name": "Super glue gel"
+  },
+  {
+   "name": "Hot glue stick",
+   "count": 1
+  },
+  {
+   "name": "Cream acrylic paint",
+   "note": "For the engraved marks"
+  },
+  {
+   "name": "USB cable with a micro-B plug",
+   "note": "One that carries data, not only charge",
+   "count": 1
+  }
+ ],
+ "tools": [
+  "Soldering iron and solder",
+  "Hex keys, 2 mm and 2.5 mm",
+  "Small cross-head screwdriver",
+  "5.5 mm and 10 mm wrenches",
+  "Wire cutters and strippers",
+  "Multimeter",
+  "Hacksaw and metal file",
+  "Tweezers",
+  "Scissors",
+  "Glue gun",
+  "Fine paint brush"
+ ],
+ "inputs": [
+  "base.material = PLA or PETG or ABS or PA12",
+  "sensor_rail.material = PLA or PETG or ABS or PA12",
+  "panel_left.material = PLA or PETG or ABS or PA12",
+  "panel_right.material = PLA or PETG or ABS or PA12",
+  "white_key.material = PLA or PETG or ABS or PA12",
+  "black_key.material = PLA or PETG or ABS or PA12",
+  "knob.material = PLA or PETG or ABS or PA12",
+  "cheek.material = PLA or PETG or ABS or PA12",
+  "button_cap.material = PLA or PETG or ABS or PA12",
+  "16 mm <= button_cap.size <= 19 mm",
+  "16 mm <= knob_1.dia <= 22 mm",
+  "base.felt_gap = 1.5 mm"
+ ],
+ "before": [
+  {
+   "title": "Choose who makes the plastic parts",
+   "note": "Your own printer: cheapest, and easy to redo a part that does not fit. It needs a bed of at least 210 × 190 mm.\nA friend’s printer, library or makerspace: the same files and settings.\nAn online service: ask for SLS or MJF nylon (PA12) for strong, even keys, or filament to save money. Under Parts, change each part’s process first, then send the STL or STEP files.\nA metal panel: a machine shop can mill the two panels in aluminum. They suit it best, but each has a lip along the front and shapes underneath, so get a quote first."
+  },
+  {
+   "title": "Order the electronics before printing",
+   "note": "Then measure what arrives, since makers differ.\nScreen board: {35.4 mm as length:1} × {33.5 mm as length:1}. Knob control shafts: 6 mm, round. Patch control shaft: 6 mm with a flat. Magnets: 4 × 2 mm.\nIf one is different, change the design first.",
+   "do": {
+    "tool": "calipers",
+    "scrap": [
+     "35.4 mm",
+     "33.5 mm",
+     "1.6 mm",
+     "plastic"
+    ],
+    "on": "right"
+   }
+  },
+  {
+   "title": "Print one of each small part first",
+   "note": "One white key, one black key, one button cap and one knob.\nThe rod should slide through both keys and let them swing. The cap should grip a switch, and the knob its shaft.\nIf one is tight or loose, change its hole by 0.1 mm and try again before you print the rest.",
+   "do": {
+    "tool": "dry_fit",
+    "scrap": [
+     "120 mm",
+     "19 mm",
+     "12 mm",
+     "plastic"
+    ],
+    "on": "all"
+   }
+  }
+ ],
+ "making": [
+  {
+   "parts": [
+    "panel_left.part",
+    "panel_right.part"
+   ],
+   "inputs": [
+    "method = print"
+   ],
+   "steps": [
+    {
+     "title": "Fill the engraved marks with paint",
+     "note": "Brush cream paint into the numbers and lines, and wipe the surface with a damp cloth before it dries.",
+     "do": {
+      "tool": "fine_brush",
+      "on": "marks.floor",
+      "color": "#efe4cc"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "knob.part"
+   ],
+   "inputs": [
+    "method = print"
+   ],
+   "steps": [
+    {
+     "title": "Paint the knob pointers",
+     "note": "One thin line of paint in each groove.",
+     "do": {
+      "tool": "fine_brush",
+      "on": "pointer.floor",
+      "color": "#c4683c"
+     }
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Melt inserts into the left half",
+   "note": "Set the iron to about 220 °C for PLA, or 250 °C for PETG or nylon.\nRest an insert on its hole and let its own weight and a light push sink it.\nStop when it is level with the plastic. Do the panel posts, then the side.",
+   "moves": [
+    {
+     "on": "base_left",
+     "up": "+z"
+    },
+    {
+     "add": "panel_inserts_l",
+     "on": "base_left",
+     "from": [
+      0,
+      -0.1392,
+      0.9903
+     ],
+     "by": "press",
+     "with": "soldering_iron"
+    },
+    {
+     "on": "base_left",
+     "up": "-x"
+    },
+    {
+     "add": "cheek_inserts_l",
+     "on": "base_left",
+     "from": "-x",
+     "by": "press",
+     "with": "soldering_iron"
+    }
+   ]
+  },
+  {
+   "title": "Melt inserts into the right half",
+   "note": "The same again. Keep each insert square to its surface, since the panel follows the tilt of the posts.",
+   "moves": [
+    {
+     "on": "base_right",
+     "up": "+z"
+    },
+    {
+     "add": "panel_inserts_r",
+     "on": "base_right",
+     "from": [
+      0,
+      -0.1392,
+      0.9903
+     ],
+     "by": "press",
+     "with": "soldering_iron"
+    },
+    {
+     "on": "base_right",
+     "up": "+x"
+    },
+    {
+     "add": "cheek_inserts_r",
+     "on": "base_right",
+     "from": "+x",
+     "by": "press",
+     "with": "soldering_iron"
+    }
+   ]
+  },
+  {
+   "title": "Bolt the two halves together",
+   "note": "Lay both halves on a flat table so the floor stays level.\nPut in all four bolts and nuts loosely, then tighten them.",
+   "moves": [
+    {
+     "on": "base_left",
+     "up": "+z"
+    },
+    {
+     "add": "base_right",
+     "on": "base_left",
+     "from": "+x"
+    },
+    {
+     "add": "nut_a",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "bolt_a",
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      "-16 mm",
+      0,
+      0
+     ],
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "nut_b",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "bolt_b",
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      "-16 mm",
+      0,
+      0
+     ],
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "nut_c",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "bolt_c",
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      "-16 mm",
+      0,
+      0
+     ],
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "nut_d",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "bolt_d",
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      "-16 mm",
+      0,
+      0
+     ],
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Stick felt on the key posts",
+   "note": "Cut 1.5 mm felt to cover the flat top of all 25 posts behind the front rail.\nThen stick 1 mm felt on the sloped inner face of the hook under every key.\nThe keys stop on these, so an uneven piece makes an uneven key.",
+   "show": [
+    "base_left",
+    "base_right"
+   ],
+   "do": {
+    "tool": "scissors",
+    "scrap": [
+     "60 mm",
+     "40 mm",
+     "1.5 mm",
+     "felt"
+    ],
+    "along": [
+     [
+      [
+       "-22 mm",
+       "-20 mm"
+      ],
+      [
+       "-22 mm",
+       "20 mm"
+      ]
+     ],
+     [
+      [
+       "-14 mm",
+       "-20 mm"
+      ],
+      [
+       "-14 mm",
+       "20 mm"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Melt inserts into the sensor rails",
+   "note": "Two in the underside of each rail.",
+   "moves": [
+    {
+     "on": "rail_left",
+     "up": "-z"
+    },
+    {
+     "add": "rail_inserts_l",
+     "on": "rail_left",
+     "from": "-z",
+     "by": "press",
+     "with": "soldering_iron"
+    },
+    {
+     "on": "rail_right",
+     "up": "-z"
+    },
+    {
+     "add": "rail_inserts_r",
+     "on": "rail_right",
+     "from": "-z",
+     "by": "press",
+     "with": "soldering_iron"
+    }
+   ]
+  },
+  {
+   "title": "Glue a Hall sensor in each pocket",
+   "note": "Printed side up, legs toward the back.\nUse a small drop of glue, and press each one level with the rail.",
+   "moves": [
+    {
+     "on": "rail_left",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "sensor_1",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_5",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_10",
+      "sensor_11",
+      "sensor_12"
+     ],
+     "on": "rail_left",
+     "from": "+z",
+     "glue": true,
+     "with": "tweezers"
+    },
+    {
+     "on": "rail_right",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_16",
+      "sensor_17",
+      "sensor_18",
+      "sensor_19",
+      "sensor_20",
+      "sensor_21",
+      "sensor_22",
+      "sensor_23",
+      "sensor_24",
+      "sensor_25"
+     ],
+     "on": "rail_right",
+     "from": "+z",
+     "glue": true,
+     "with": "tweezers"
+    }
+   ]
+  },
+  {
+   "title": "Join power and ground along each rail",
+   "note": "Seen from the front, each sensor has signal on the left, ground in the middle and 3.3 V on the right.\nRun one red wire along all the right legs, and one black along all the middle legs.\nSleeve any bare wire that could touch its neighbor.",
+   "wires": [
+    {
+     "color": [
+      "red"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_1",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "sensor_12",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "via": [
+      [
+       "sensor_2",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_3",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_4",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_5",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_6",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_7",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_8",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_9",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_10",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_11",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_1",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "sensor_12",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "via": [
+      [
+       "sensor_2",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_3",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_4",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_5",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_6",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_7",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_8",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_9",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_10",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_11",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_13",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "sensor_25",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "via": [
+      [
+       "sensor_14",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_15",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_16",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_17",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_18",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_19",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_20",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_21",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_22",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_23",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_24",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_13",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "sensor_25",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "via": [
+      [
+       "sensor_14",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_15",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_16",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_17",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_18",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_19",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_20",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_21",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_22",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_23",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_24",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Solder a signal wire to each sensor",
+   "note": "About 350 mm each, on the left leg. Number both ends with tape, 1 at the lowest key to 25 at the highest.\nAdd a long red and a long black wire to each rail.",
+   "show": [
+    "rail_left",
+    "rail_right"
+   ],
+   "do": [
+    {
+     "tool": "soldering_iron",
+     "on": "sensor_1.legs + sensor_12.legs + sensor_13.legs + sensor_25.legs",
+     "does": "solder"
+    }
+   ]
+  },
+  {
+   "title": "Screw the sensor rails in",
+   "note": "Screws come up from under the floor. Feed the wires back over the spring bar and out through the square gates in the rear wall of the key area.",
+   "moves": [
+    {
+     "add": "rail_left",
+     "on": "base_left",
+     "from": "+z"
+    },
+    {
+     "add": "rail_right",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "on": "base_left",
+     "up": "-z"
+    },
+    {
+     "add": "rail_screws_l",
+     "on": "base_left",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "rail_screws_r",
+     "on": "base_right",
+     "from": "-z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "on": "base_left",
+     "up": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Solder the sensor input board",
+   "note": "Both multiplexers go on one perfboard. Turn each so its C0 to C15 row is on the outer edge.\nThe rear one is number 1.",
+   "moves": [
+    {
+     "on": "mux_board",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "mux_1",
+      "mux_2"
+     ],
+     "on": "mux_board",
+     "from": "+z"
+    }
+   ],
+   "solder": {
+    "parts": [
+     "mux_1",
+     "mux_2"
+    ],
+    "on": "mux_board"
+   }
+  },
+  {
+   "title": "Solder the Teensy board",
+   "note": "USB socket toward the back edge.\nPut the 3.3 V regulator board to the left of the Teensy, with its input on 5V and GND. It feeds only the 25 sensors.\nAdd the 10 µF capacitor across its output.",
+   "moves": [
+    {
+     "on": "main_board",
+     "up": "+z"
+    },
+    {
+     "add": "teensy",
+     "on": "main_board",
+     "from": "+z"
+    }
+   ],
+   "solder": {
+    "parts": [
+     "teensy"
+    ],
+    "on": "main_board"
+   },
+   "wires": [
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "main_board",
+       "7.62 mm",
+       "20.21 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "17.67 mm",
+       0
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-22 mm",
+       "-4.0 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-22 mm",
+       "-1.46 mm",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wire the two boards together",
+   "note": "Teensy 3.3V to VCC, GND to GND and EN.\nPins 2, 3, 4 and 5 to S0, S1, S2 and S3 on both.\nPin 14 to SIG on multiplexer 1, pin 15 to SIG on 2.",
+   "wires": [
+    {
+     "color": [
+      "red",
+      "black",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469",
+      "#8a6bbf",
+      "#e8e2d0",
+      "#8f959c"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "main_board",
+       "7.62 mm",
+       "15.13 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "17.67 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "12.59 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "10.05 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "7.51 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "4.97 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "-10.27 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "-7.73 mm",
+       0
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-8.89 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-6.35 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-1.27 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "1.27 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "3.81 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "6.35 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "8.89 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "8.89 mm",
+       "-1.8 mm",
+       0
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black",
+      "black",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469",
+      "#8a6bbf"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "mux_board",
+       "-8.89 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-6.35 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-3.81 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-1.27 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "1.27 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "3.81 mm",
+       "1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "6.35 mm",
+       "1.8 mm",
+       0
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-8.89 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-6.35 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-3.81 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-1.27 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "1.27 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "3.81 mm",
+       "-1.8 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "6.35 mm",
+       "-1.8 mm",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Connect the 25 sensors",
+   "note": "Sensors 1 to 16 go to C0 to C15 on multiplexer 1.\nSensors 17 to 25 go to C0 to C8 on multiplexer 2.\nBoth rails take red from the regulator output and black from ground, not from the Teensy 3.3V pin.\nSolder to the pin tails under the board while it is loose. Keep the wires flat where they cross the spring bar, under the keys.",
+   "wires": [
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_1",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_2",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_3",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_4",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-19.05 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-16.51 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-13.97 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-11.43 mm",
+       "17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "-126 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "-120 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_5",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_6",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_7",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_8",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-8.89 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-6.35 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-3.81 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-1.27 mm",
+       "17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "-79 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "-73.1 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_9",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_10",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_11",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_12",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "1.27 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "3.81 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "6.35 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "8.89 mm",
+       "17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "-44.2 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "-38.5 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_13",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_14",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_15",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_16",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "11.43 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "13.97 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "16.51 mm",
+       "17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "19.05 mm",
+       "17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "13.9 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "24 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ],
+      [
+       "-10 mm",
+       "50 mm",
+       "24 mm"
+      ],
+      [
+       "-34 mm",
+       "60 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469",
+      "#8a6bbf"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_17",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_18",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_19",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_20",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_21",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-19.05 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-16.51 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-13.97 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-11.43 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-8.89 mm",
+       "-17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "60.6 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "70.9 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ],
+      [
+       "-10 mm",
+       "50 mm",
+       "24 mm"
+      ],
+      [
+       "-34 mm",
+       "45 mm",
+       "4.8 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "0.8 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_22",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_23",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_24",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_25",
+       "-1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "-6.35 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-3.81 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "-1.27 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "1.27 mm",
+       "-17 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "107.3 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "105.5 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ],
+      [
+       "-10 mm",
+       "50 mm",
+       "24 mm"
+      ],
+      [
+       "-34 mm",
+       "45 mm",
+       "4.8 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_12",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_12",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-22 mm",
+       "3.62 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-22 mm",
+       "6.16 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "-20.8 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "-38.5 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ],
+      [
+       "-10 mm",
+       "50 mm",
+       "24 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "sensor_13",
+       "1.27 mm",
+       "5.5 mm",
+       "0.7 mm"
+      ],
+      [
+       "sensor_13",
+       0,
+       "5.5 mm",
+       "0.7 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-22 mm",
+       "3.62 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-22 mm",
+       "6.16 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "1.9 mm",
+       "-20 mm",
+       "12.8 mm"
+      ],
+      [
+       "24 mm",
+       "25.5 mm",
+       "6.5 mm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fit the left panel",
+   "note": "Snap in the 8 button switches from the top, with their two pins toward the back.\nTake the nut off each knob control, push it up from below with its legs toward the keys, and do up the nut.",
+   "moves": [
+    {
+     "on": "panel_left",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "switch_patch_1",
+      "switch_patch_2",
+      "switch_patch_3",
+      "switch_patch_4",
+      "switch_patch_5",
+      "switch_patch_6",
+      "switch_patch_7",
+      "switch_patch_8"
+     ],
+     "on": "panel_left",
+     "from": "+z",
+     "by": "snap"
+    },
+    {
+     "add": "stem_patch_1",
+     "on": "switch_patch_1",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_2",
+     "on": "switch_patch_2",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_3",
+     "on": "switch_patch_3",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_4",
+     "on": "switch_patch_4",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_5",
+     "on": "switch_patch_5",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_6",
+     "on": "switch_patch_6",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_7",
+     "on": "switch_patch_7",
+     "from": "+z"
+    },
+    {
+     "add": "stem_patch_8",
+     "on": "switch_patch_8",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "pot_1",
+      "pot_2",
+      "pot_3",
+      "pot_4",
+      "pot_5",
+      "pot_6",
+      "pot_7",
+      "pot_8"
+     ],
+     "on": "panel_left",
+     "from": "-z",
+     "with": "wrench"
+    }
+   ]
+  },
+  {
+   "title": "Fit the right panel",
+   "note": "Snap in the two octave switches.\nThe patch control goes in from below, with its nut on top.\nLay the screen in its frame, glass toward the window, and hold it with two dabs of hot glue at the edges.",
+   "moves": [
+    {
+     "on": "panel_right",
+     "up": "+z"
+    },
+    {
+     "add": [
+      "switch_octave_down",
+      "switch_octave_up"
+     ],
+     "on": "panel_right",
+     "from": "+z",
+     "by": "snap"
+    },
+    {
+     "add": "stem_octave_down",
+     "on": "switch_octave_down",
+     "from": "+z"
+    },
+    {
+     "add": "stem_octave_up",
+     "on": "switch_octave_up",
+     "from": "+z"
+    },
+    {
+     "add": "encoder",
+     "on": "panel_right",
+     "from": "-z",
+     "with": "wrench"
+    },
+    {
+     "add": "encoder_shaft",
+     "on": "encoder",
+     "from": "+z"
+    },
+    {
+     "add": "screen",
+     "on": "panel_right",
+     "from": "-z",
+     "with": "glue_gun"
+    }
+   ]
+  },
+  {
+   "title": "Join power and ground on the panels",
+   "note": "One black wire links a pin of every switch.\nA second black links the left leg of every knob control, and a red links the right legs.\nIf the knobs work backwards when you test them, swap the red and the black.",
+   "wires": [
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "switch_patch_1",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "switch_patch_8",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "via": [
+      [
+       "switch_patch_2",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_3",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_4",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_5",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_6",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_7",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "switch_octave_down",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "switch_octave_up",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_1",
+       "-5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "pot_5",
+       "-5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "via": [
+      [
+       "pot_1",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_2",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_2",
+       "-5 mm",
+       "-16.5 mm",
+       "-7.5 mm"
+      ],
+      [
+       "pot_2",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_3",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_3",
+       "-5 mm",
+       "-16.5 mm",
+       "-7.5 mm"
+      ],
+      [
+       "pot_3",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_4",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_4",
+       "-5 mm",
+       "-16.5 mm",
+       "-7.5 mm"
+      ],
+      [
+       "pot_4",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_5",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_5",
+       "-5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "pot_8",
+       "-5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "via": [
+      [
+       "pot_5",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_6",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_6",
+       "-5 mm",
+       "-16.5 mm",
+       "-7.5 mm"
+      ],
+      [
+       "pot_6",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_7",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_7",
+       "-5 mm",
+       "-16.5 mm",
+       "-7.5 mm"
+      ],
+      [
+       "pot_7",
+       "-2 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ],
+      [
+       "pot_8",
+       "-8 mm",
+       "-16.5 mm",
+       "-9.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_1",
+       "5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "pot_5",
+       "5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "via": [
+      [
+       "pot_1",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_2",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_2",
+       "5 mm",
+       "-16.5 mm",
+       "-9 mm"
+      ],
+      [
+       "pot_2",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_3",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_3",
+       "5 mm",
+       "-16.5 mm",
+       "-9 mm"
+      ],
+      [
+       "pot_3",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_4",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_4",
+       "5 mm",
+       "-16.5 mm",
+       "-9 mm"
+      ],
+      [
+       "pot_4",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_5",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_5",
+       "5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "pot_8",
+       "5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "via": [
+      [
+       "pot_5",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_6",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_6",
+       "5 mm",
+       "-16.5 mm",
+       "-9 mm"
+      ],
+      [
+       "pot_6",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_7",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_7",
+       "5 mm",
+       "-16.5 mm",
+       "-9 mm"
+      ],
+      [
+       "pot_7",
+       "8 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ],
+      [
+       "pot_8",
+       "2 mm",
+       "-16.5 mm",
+       "-11.5 mm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Connect the left panel to the boards",
+   "note": "Leave 150 mm of slack, so the panel can lie open behind the case.\nButtons 1 to 4 go to Teensy pins 9 to 12. Buttons 5 to 8 go to 17, 20, 21 and 22.\nMiddle legs of knobs 1 to 7 go to C9 to C15 on multiplexer 2, and knob 8 to pin 16.\nThe knobs take red from the Teensy 3.3V pin.",
+   "wires": [
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "switch_patch_1",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_2",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_3",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_4",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "-5.19 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "-7.73 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "-10.27 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "-12.81 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "-40 mm",
+       "25.5 mm",
+       "37 mm"
+      ],
+      [
+       "60 mm",
+       "52 mm",
+       "26 mm"
+      ],
+      [
+       "64 mm",
+       "52 mm",
+       "4.8 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#8a6bbf",
+      "#d97fa5",
+      "#8f959c",
+      "#7a5230"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "switch_patch_5",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_6",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_7",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_patch_8",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "7.62 mm",
+       "-2.65 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "4.97 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "7.51 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "10.05 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "60 mm",
+       "52 mm",
+       "26 mm"
+      ],
+      [
+       "64 mm",
+       "52 mm",
+       "4.8 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0",
+      "#e3a63a",
+      "#4f8fc0",
+      "#5aa469",
+      "#8a6bbf",
+      "#d97fa5",
+      "#8f959c"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_1",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_2",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_3",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_4",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_5",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_6",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_7",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "mux_board",
+       "3.81 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "6.35 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "8.89 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "11.43 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "13.97 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "16.51 mm",
+       "-17 mm",
+       0
+      ],
+      [
+       "mux_board",
+       "19.05 mm",
+       "-17 mm",
+       0
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#e8e2d0"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_8",
+       0,
+       "-16.5 mm",
+       "-6.3 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "7.62 mm",
+       "-5.19 mm",
+       0
+      ]
+     ]
+    },
+    {
+     "color": [
+      "red",
+      "black",
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "pot_8",
+       "5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "pot_8",
+       "-5 mm",
+       "-16.5 mm",
+       "-6.3 mm"
+      ],
+      [
+       "switch_patch_8",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "7.62 mm",
+       "15.13 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "17.67 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "17.67 mm",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Connect the right panel to the boards",
+   "note": "Octave down to pin 23, octave up to pin 1.\nPatch control: the row of three is A, ground, B, to pins 6, GND and 7. The row of two is its push switch, to pin 8 and GND.\nScreen: SDA to 18, SCL to 19, VCC to the Teensy 3.3V pin, GND to GND. Go by the names printed on it, since their order varies.",
+   "wires": [
+    {
+     "color": [
+      "#e3a63a",
+      "#4f8fc0",
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "switch_octave_down",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_octave_up",
+       "2.5 mm",
+       "5 mm",
+       "-8.1 mm"
+      ],
+      [
+       "switch_octave_down",
+       "-3.8 mm",
+       "2.5 mm",
+       "-8.1 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "7.62 mm",
+       "12.59 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "15.13 mm",
+       0
+      ],
+      [
+       "main_board",
+       "-7.62 mm",
+       "20.21 mm",
+       0
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#5aa469"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "encoder",
+       "-2.5 mm",
+       "-6 mm",
+       "-9.8 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "2.43 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "62 mm",
+       "50 mm",
+       "24 mm"
+      ],
+      [
+       "66 mm",
+       "50 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "encoder",
+       0,
+       "-6 mm",
+       "-9.8 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "20.21 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "62 mm",
+       "62 mm",
+       "24 mm"
+      ],
+      [
+       "66 mm",
+       "62 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#8a6bbf"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "encoder",
+       "2.5 mm",
+       "-6 mm",
+       "-9.8 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "-0.11 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "62 mm",
+       "48 mm",
+       "24 mm"
+      ],
+      [
+       "66 mm",
+       "48 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "#d97fa5"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "encoder",
+       "-2.5 mm",
+       "6 mm",
+       "-9.8 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "-2.65 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "62 mm",
+       "46 mm",
+       "24 mm"
+      ],
+      [
+       "66 mm",
+       "46 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "encoder",
+       "2.5 mm",
+       "6 mm",
+       "-9.8 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "-7.62 mm",
+       "20.21 mm",
+       0
+      ]
+     ],
+     "via": [
+      [
+       "62 mm",
+       "60 mm",
+       "24 mm"
+      ],
+      [
+       "66 mm",
+       "60 mm",
+       "4.6 mm"
+      ]
+     ]
+    },
+    {
+     "color": [
+      "black",
+      "red",
+      "#4f8fc0",
+      "#e8e2d0"
+     ],
+     "d": "1 mm",
+     "ends": [
+      "solder",
+      "solder"
+     ],
+     "from": [
+      [
+       "screen",
+       "-3.81 mm",
+       "15.5 mm",
+       "-1.6 mm"
+      ],
+      [
+       "screen",
+       "-1.27 mm",
+       "15.5 mm",
+       "-1.6 mm"
+      ],
+      [
+       "screen",
+       "1.27 mm",
+       "15.5 mm",
+       "-1.6 mm"
+      ],
+      [
+       "screen",
+       "3.81 mm",
+       "15.5 mm",
+       "-1.6 mm"
+      ]
+     ],
+     "to": [
+      [
+       "main_board",
+       "7.62 mm",
+       "17.67 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "15.13 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "2.43 mm",
+       0
+      ],
+      [
+       "main_board",
+       "7.62 mm",
+       "-0.11 mm",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Screw both boards down",
+   "note": "Check first that no solder joint touches another, and that the USB socket lines up with the slot in the back.",
+   "moves": [
+    {
+     "add": "mux_board",
+     "on": "base_left",
+     "from": "+z"
+    },
+    {
+     "add": "board_screws_l",
+     "on": "mux_board",
+     "from": "+z",
+     "by": "screw",
+     "with": "screwdriver"
+    },
+    {
+     "add": "main_board",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "board_screws_r",
+     "on": "main_board",
+     "from": "+z",
+     "by": "screw",
+     "with": "screwdriver"
+    }
+   ]
+  },
+  {
+   "title": "Glue a magnet into every key",
+   "note": "Mark one face of each magnet, and put the marked face down in all 25 keys.\nPush it in flush and let the glue set.\nKeep loose magnets away from children. Two swallowed magnets can badly injure.",
+   "moves": [
+    {
+     "on": "c_3",
+     "up": "-z"
+    },
+    {
+     "add": "magnet_c_3",
+     "on": "c_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_c_sharp_3",
+     "on": "c_sharp_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_d_3",
+     "on": "d_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_d_sharp_3",
+     "on": "d_sharp_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_e_3",
+     "on": "e_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_f_3",
+     "on": "f_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_f_sharp_3",
+     "on": "f_sharp_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_g_3",
+     "on": "g_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_g_sharp_3",
+     "on": "g_sharp_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_a_3",
+     "on": "a_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_a_sharp_3",
+     "on": "a_sharp_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_b_3",
+     "on": "b_3",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_c_4",
+     "on": "c_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_c_sharp_4",
+     "on": "c_sharp_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_d_4",
+     "on": "d_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_d_sharp_4",
+     "on": "d_sharp_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_e_4",
+     "on": "e_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_f_4",
+     "on": "f_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_f_sharp_4",
+     "on": "f_sharp_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_g_4",
+     "on": "g_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_g_sharp_4",
+     "on": "g_sharp_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_a_4",
+     "on": "a_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_a_sharp_4",
+     "on": "a_sharp_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_b_4",
+     "on": "b_4",
+     "from": "-z",
+     "glue": true
+    },
+    {
+     "add": "magnet_c_5",
+     "on": "c_5",
+     "from": "-z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Cut the hinge rod to length",
+   "note": "{rod.long as length}, if yours came longer. Round both ends with a file so it slides through the keys.",
+   "show": [
+    "rod"
+   ],
+   "do": [
+    {
+     "tool": "hacksaw",
+     "on": "rod.start",
+     "in": "vise"
+    },
+    {
+     "tool": "file",
+     "on": "rod.soft_ends",
+     "in": "vise"
+    }
+   ]
+  },
+  {
+   "title": "Stand a spring in each seat",
+   "note": "25 springs, one in each shallow round seat.",
+   "moves": [
+    {
+     "add": "springs_left",
+     "on": "base_left",
+     "from": "+z",
+     "with": "tweezers"
+    },
+    {
+     "add": "springs_right",
+     "on": "base_right",
+     "from": "+z",
+     "with": "tweezers"
+    }
+   ]
+  },
+  {
+   "title": "Set the black keys in place",
+   "note": "Hold each key about 3 mm high and 2 mm forward.\nLower it over its spring, then push it back so its hook slides under the post.",
+   "moves": [
+    {
+     "add": [
+      "c_sharp_3",
+      "d_sharp_3",
+      "f_sharp_3",
+      "g_sharp_3",
+      "a_sharp_3"
+     ],
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      0,
+      "-1.8 mm",
+      "3.6 mm"
+     ],
+     "with": "hand"
+    },
+    {
+     "add": [
+      "c_sharp_4",
+      "d_sharp_4",
+      "f_sharp_4",
+      "g_sharp_4",
+      "a_sharp_4"
+     ],
+     "on": "base_right",
+     "from": "+z",
+     "slide": [
+      0,
+      "-1.8 mm",
+      "3.6 mm"
+     ],
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Set the white keys in place",
+   "note": "The same way, about 2 mm high. The low C goes at the left, and the key with a full-width back is the top C.",
+   "moves": [
+    {
+     "add": [
+      "c_3",
+      "d_3",
+      "e_3",
+      "f_3",
+      "g_3",
+      "a_3",
+      "b_3"
+     ],
+     "on": "base_left",
+     "from": "+z",
+     "slide": [
+      0,
+      "-2 mm",
+      "2.2 mm"
+     ],
+     "with": "hand"
+    },
+    {
+     "add": [
+      "c_4",
+      "d_4",
+      "e_4",
+      "f_4",
+      "g_4",
+      "a_4",
+      "b_4",
+      "c_5"
+     ],
+     "on": "base_right",
+     "from": "+z",
+     "slide": [
+      0,
+      "-2 mm",
+      "2.2 mm"
+     ],
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Slide in the hinge rod",
+   "note": "Start from the left side. Press down the back of each key in turn, so its hole lines up, and push the rod through.\nEvery key should drop and spring back freely.",
+   "moves": [
+    {
+     "add": "rod",
+     "on": "base_left",
+     "from": "-x",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Check it, load the program and test",
+   "note": "Before you plug it in, use a multimeter to check that 3.3 V and GND are not joined, on the Teensy and on the regulator.\nIn the Arduino IDE with Teensy support, open the Haptos sketch, choose Teensy 4.0 and USB Type Serial + MIDI, and upload it.\nCalibrate once: hold the patch dial down while you plug in, let go, wait two seconds, press every key all the way down, then push the dial to save.\nFor live readings, open the Serial Monitor and send the letter t.\nTest every key, button and knob while the panels are still open. Unplug it before you solder again.",
+   "show": [
+    "teensy",
+    "main_board"
+   ],
+   "do": {
+    "tool": "laptop"
+   }
+  },
+  {
+   "title": "Screw the panels down",
+   "note": "Tuck the wires behind the spine, clear of the keys.\nTighten by hand only. The plastic holds the inserts, not the screw.",
+   "moves": [
+    {
+     "add": "panel_left",
+     "on": "base_left",
+     "from": "+z"
+    },
+    {
+     "add": "panel_right",
+     "on": "base_right",
+     "from": "+z"
+    },
+    {
+     "add": "panel_screws_l",
+     "on": "panel_left",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "panel_screws_r",
+     "on": "panel_right",
+     "from": "+z",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Press on the knobs and button caps",
+   "note": "Point each knob to the first mark with its control turned fully left.\nThe big knob goes on the patch control. Line up its flat.",
+   "moves": [
+    {
+     "add": "cap_patch_1",
+     "on": "switch_patch_1",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_2",
+     "on": "switch_patch_2",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_3",
+     "on": "switch_patch_3",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_4",
+     "on": "switch_patch_4",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_5",
+     "on": "switch_patch_5",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_6",
+     "on": "switch_patch_6",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_7",
+     "on": "switch_patch_7",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_patch_8",
+     "on": "switch_patch_8",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_octave_down",
+     "on": "switch_octave_down",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "cap_octave_up",
+     "on": "switch_octave_up",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_1",
+     "on": "pot_1",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_2",
+     "on": "pot_2",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_3",
+     "on": "pot_3",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_4",
+     "on": "pot_4",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_5",
+     "on": "pot_5",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_6",
+     "on": "pot_6",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_7",
+     "on": "pot_7",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "knob_8",
+     "on": "pot_8",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    },
+    {
+     "add": "patch_knob",
+     "on": "encoder_shaft",
+     "from": "+z",
+     "by": "press",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Screw on the end cheeks",
+   "note": "They also stop the hinge rod sliding out, so fit both before you play it.",
+   "moves": [
+    {
+     "add": "cheek_left",
+     "on": "base_left",
+     "from": "-x"
+    },
+    {
+     "add": "cheek_screws_l",
+     "on": "cheek_left",
+     "from": "-x",
+     "by": "screw",
+     "with": "hex_key"
+    },
+    {
+     "add": "cheek_right",
+     "on": "base_right",
+     "from": "+x"
+    },
+    {
+     "add": "cheek_screws_r",
+     "on": "cheek_right",
+     "from": "+x",
+     "by": "screw",
+     "with": "hex_key"
+    }
+   ]
+  },
+  {
+   "title": "Stick on the feet",
+   "note": "Eight, in the round recesses underneath.",
+   "moves": [
+    {
+     "on": "base_left",
+     "up": "-z"
+    },
+    {
+     "add": "feet_l",
+     "on": "base_left",
+     "from": "-z"
+    },
+    {
+     "add": "feet_r",
+     "on": "base_right",
+     "from": "-z"
+    },
+    {
+     "on": "base_left",
+     "up": "+z"
+    }
+   ]
+  }
+ ],
+ "flexible": [
+  "pot_1",
+  "pot_2",
+  "pot_3",
+  "pot_4",
+  "pot_5",
+  "pot_6",
+  "pot_7",
+  "pot_8",
+  "encoder",
+  "springs_left",
+  "springs_right"
+ ]
+}

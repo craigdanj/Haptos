@@ -1,0 +1,22 @@
+partdown 3
+part "Button switch" {
+  material "PA66" (density: 1140 kg/m3)
+  color "#e9e4d8"
+  bought
+  designation "Cherry MX style key switch, linear, plate mount"
+  sketch low_plan on xy { low = rect(13.9 mm, 13.9 mm) }
+  lower = extrude(low_plan, 5 mm, down: true)
+  sketch flange_plan on xy { flange = rect(15.6 mm, 15.6 mm, corner: 0.5 mm) }
+  flange = extrude(flange_plan, 1 mm)
+  sketch a on xy(1 mm) { outline = rect(14 mm, 14 mm, corner: 0.5 mm) }
+  sketch b on xy(6.6 mm) { outline = rect(10.6 mm, 11 mm, corner: 0.5 mm) }
+  upper = loft([a, b])
+  sketch well_plan on upper.end { well = rect(7.4 mm, 6.2 mm) }
+  well = cut(well_plan, depth: 9 mm)
+  sketch pin_plan on lower.end { pins = repeat(circle(d: 1.4 mm), at: [[-3.8 mm, 2.5 mm], [2.5 mm, 5 mm]]) }
+  pins = extrude(pin_plan, 3.3 mm)
+  color pins "#c9ccd1"
+  // The cap sits here, on the stem.
+  frame cap = place(origin: [0, 0, 4.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

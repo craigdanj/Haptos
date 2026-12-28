@@ -1,0 +1,3156 @@
+{
+ "title": "Try it",
+ "about": "Play it and change patches; the synth sounds are illustrated",
+ "show": "world",
+ "format": "4.160",
+ "physics": 8,
+ "result": "simulated",
+ "place": "desk",
+ "design": {
+  "flexible": [
+   "springs_left",
+   "springs_right",
+   "encoder",
+   "switch_patch_1",
+   "switch_patch_2",
+   "switch_patch_3",
+   "switch_patch_4",
+   "switch_patch_5",
+   "switch_patch_6",
+   "switch_patch_7",
+   "switch_patch_8",
+   "switch_octave_down",
+   "switch_octave_up",
+   "pot_1",
+   "pot_2",
+   "pot_3",
+   "pot_4",
+   "pot_5",
+   "pot_6",
+   "pot_7",
+   "pot_8"
+  ]
+ },
+ "joints": {
+  "press_c_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "push_patch_1": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_2": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_3": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_4": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_5": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_6": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_7": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_patch_8": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_octave_down": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "push_octave_up": {
+   "spring": "0.06 N/mm",
+   "rest": "6 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  }
+ },
+ "props": {
+  "laptop": {
+   "model": "laptop",
+   "at": [
+    0,
+    "262 mm",
+    0
+   ]
+  },
+  "monitor": {
+   "on": "laptop",
+   "at": [
+    0,
+    "82 mm",
+    "118 mm"
+   ],
+   "turn": [
+    "72 deg",
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "230 mm",
+      "120 mm",
+      "0.6 mm"
+     ],
+     "color": "#10202a",
+     "ink": "#8fe3d2",
+     "text": "Waiting for MIDI",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "cable": {
+   "on": "design",
+   "shapes": [
+    {
+     "tube": [
+      [
+       "100 mm",
+       "79 mm",
+       "12.5 mm"
+      ],
+      [
+       "100 mm",
+       "100 mm",
+       "10 mm"
+      ],
+      [
+       "125 mm",
+       "124 mm",
+       "3 mm"
+      ],
+      [
+       "178 mm",
+       "150 mm",
+       "3 mm"
+      ],
+      [
+       "196 mm",
+       "200 mm",
+       "4 mm"
+      ],
+      [
+       "160 mm",
+       "225 mm",
+       "8 mm"
+      ]
+     ],
+     "d": "4 mm",
+     "color": "#2b2b2e",
+     "material": "rubber",
+     "ghost": true
+    }
+   ]
+  },
+  "mug": {
+   "model": "mug",
+   "at": [
+    "245 mm",
+    "70 mm",
+    0
+   ]
+  },
+  "headphones": {
+   "model": "headphones",
+   "at": [
+    "-300 mm",
+    "150 mm",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "25 deg"
+   ]
+  },
+  "oled": {
+   "on": "screen",
+   "at": [
+    0,
+    0,
+    "1.75 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "30.6 mm",
+      "16.6 mm",
+      "0.3 mm"
+     ],
+     "color": "#070b10",
+     "ink": "#a8f0e2",
+     "text": "1  TINE",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_3": {
+   "on": "c_3",
+   "at": [
+    0,
+    "14 mm",
+    "822 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "41.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_3": {
+   "on": "c_sharp_3",
+   "at": [
+    0,
+    "14 mm",
+    "842 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_3": {
+   "on": "d_3",
+   "at": [
+    0,
+    "14 mm",
+    "862 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_3": {
+   "on": "d_sharp_3",
+   "at": [
+    0,
+    "14 mm",
+    "882 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_3": {
+   "on": "e_3",
+   "at": [
+    0,
+    "14 mm",
+    "902 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_3": {
+   "on": "f_3",
+   "at": [
+    0,
+    "14 mm",
+    "922 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_3": {
+   "on": "f_sharp_3",
+   "at": [
+    0,
+    "14 mm",
+    "942 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_3": {
+   "on": "g_3",
+   "at": [
+    0,
+    "14 mm",
+    "962 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_3": {
+   "on": "g_sharp_3",
+   "at": [
+    0,
+    "14 mm",
+    "982 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_3": {
+   "on": "a_3",
+   "at": [
+    0,
+    "14 mm",
+    "1002 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_3": {
+   "on": "a_sharp_3",
+   "at": [
+    0,
+    "14 mm",
+    "822 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "41.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_3": {
+   "on": "b_3",
+   "at": [
+    0,
+    "14 mm",
+    "842 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_4": {
+   "on": "c_4",
+   "at": [
+    0,
+    "14 mm",
+    "862 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_4": {
+   "on": "c_sharp_4",
+   "at": [
+    0,
+    "14 mm",
+    "882 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_4": {
+   "on": "d_4",
+   "at": [
+    0,
+    "14 mm",
+    "902 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_4": {
+   "on": "d_sharp_4",
+   "at": [
+    0,
+    "14 mm",
+    "922 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_4": {
+   "on": "e_4",
+   "at": [
+    0,
+    "14 mm",
+    "942 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_4": {
+   "on": "f_4",
+   "at": [
+    0,
+    "14 mm",
+    "962 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_4": {
+   "on": "f_sharp_4",
+   "at": [
+    0,
+    "14 mm",
+    "982 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_4": {
+   "on": "g_4",
+   "at": [
+    0,
+    "14 mm",
+    "1002 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_4": {
+   "on": "g_sharp_4",
+   "at": [
+    0,
+    "14 mm",
+    "822 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "41.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_4": {
+   "on": "a_4",
+   "at": [
+    0,
+    "14 mm",
+    "842 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.9 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_4": {
+   "on": "a_sharp_4",
+   "at": [
+    0,
+    "14 mm",
+    "862 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_4": {
+   "on": "b_4",
+   "at": [
+    0,
+    "14 mm",
+    "882 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_5": {
+   "on": "c_5",
+   "at": [
+    0,
+    "14 mm",
+    "902 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_1": {
+   "on": "cap_patch_1",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_2": {
+   "on": "cap_patch_2",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_3": {
+   "on": "cap_patch_3",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_4": {
+   "on": "cap_patch_4",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_5": {
+   "on": "cap_patch_5",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_6": {
+   "on": "cap_patch_6",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_7": {
+   "on": "cap_patch_7",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_patch_8": {
+   "on": "cap_patch_8",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_octave_down": {
+   "on": "cap_octave_down",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_cap_octave_up": {
+   "on": "cap_octave_up",
+   "at": [
+    0,
+    0,
+    "603 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "2.4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  }
+ },
+ "grips": {
+  "cap_patch_1": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_2": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_3": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_4": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_5": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_6": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_7": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_patch_8": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_octave_down": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "cap_octave_up": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "7.2 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_1": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_2": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_3": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_4": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_5": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_6": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_7": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "knob_8": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "patch_knob": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "11 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  }
+ },
+ "sounds": {
+  "note0": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "130.81 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "261.63 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "523.25 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note1": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "138.59 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "277.18 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "554.37 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note2": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "146.83 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "293.66 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "587.33 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note3": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "155.56 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "311.13 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "622.25 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note4": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "164.81 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "329.63 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "659.26 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note5": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "174.61 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "349.23 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "698.46 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note6": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "185.00 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "369.99 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "739.99 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note7": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "196.00 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "392.00 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "783.99 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note8": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "207.65 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "415.30 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "830.61 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note9": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "220.00 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "440.00 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "880.00 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note10": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "233.08 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "466.16 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "932.33 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note11": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "246.94 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "493.88 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "987.77 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note12": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "261.63 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "523.25 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1046.50 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note13": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "277.18 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "554.37 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1108.73 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note14": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "293.66 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "587.33 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1174.66 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note15": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "311.13 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "622.25 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1244.51 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note16": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "329.63 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "659.26 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1318.51 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note17": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "349.23 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "698.46 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1396.91 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note18": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "369.99 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "739.99 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1479.98 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note19": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "392.00 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "783.99 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1567.98 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note20": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "415.30 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "830.61 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1661.22 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note21": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "440.00 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "880.00 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1760.00 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note22": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "466.16 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "932.33 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1864.66 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note23": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "493.88 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "987.77 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "1975.53 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ],
+  "note24": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "523.25 Hz",
+    "level": [
+     0.15,
+     0.1,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.9 s",
+    "frequency": "1046.50 Hz",
+    "level": [
+     0.04,
+     0.02,
+     0.008,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.3 s",
+    "frequency": "2093.00 Hz",
+    "level": [
+     0.035,
+     0.01,
+     0
+    ]
+   }
+  ]
+ },
+ "electronics": {
+  "sensors": {
+   "s0": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-37.6 mm",
+     "822 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s1": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-38.9 mm",
+     "842 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s2": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-40.2 mm",
+     "862 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s3": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-41.5 mm",
+     "882 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s4": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-42.8 mm",
+     "902 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s5": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-44.1 mm",
+     "922 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s6": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-45.4 mm",
+     "942 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s7": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-46.7 mm",
+     "962 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s8": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-48.0 mm",
+     "982 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "s9": {
+    "distance": [
+     "design",
+     "-180 mm",
+     "-49.2 mm",
+     "1002 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "row": {
+    "distance": [
+     "panel_left",
+     "-180 mm",
+     "20 mm",
+     "604.6 mm"
+    ],
+    "toward": [
+     1,
+     0,
+     0
+    ],
+    "reach": "360 mm"
+   },
+   "enc": {
+    "joint": "turn_patch"
+   }
+  },
+  "loop": {
+   "d0": "abs(s0 - 38.0 mm) < 4 mm",
+   "d1": "abs(s1 - 45.9 mm) < 4 mm",
+   "d2": "abs(s2 - 58.0 mm) < 4 mm",
+   "d3": "abs(s3 - 70.1 mm) < 4 mm",
+   "d4": "abs(s4 - 78.0 mm) < 4 mm",
+   "d5": "abs(s5 - 98.0 mm) < 4 mm",
+   "d6": "abs(s6 - 104.9 mm) < 4 mm",
+   "d7": "abs(s7 - 118.0 mm) < 4 mm",
+   "d8": "abs(s8 - 128.0 mm) < 4 mm",
+   "d9": "abs(s9 - 138.0 mm) < 4 mm",
+   "d10": "abs(s0 - 151.1 mm) < 4 mm",
+   "d11": "abs(s1 - 158.0 mm) < 4 mm",
+   "d12": "abs(s2 - 178.0 mm) < 4 mm",
+   "d13": "abs(s3 - 185.9 mm) < 4 mm",
+   "d14": "abs(s4 - 198.0 mm) < 4 mm",
+   "d15": "abs(s5 - 210.1 mm) < 4 mm",
+   "d16": "abs(s6 - 218.0 mm) < 4 mm",
+   "d17": "abs(s7 - 238.0 mm) < 4 mm",
+   "d18": "abs(s8 - 244.9 mm) < 4 mm",
+   "d19": "abs(s9 - 258.0 mm) < 4 mm",
+   "d20": "abs(s0 - 268.0 mm) < 4 mm",
+   "d21": "abs(s1 - 278.0 mm) < 4 mm",
+   "d22": "abs(s2 - 291.1 mm) < 4 mm",
+   "d23": "abs(s3 - 298.0 mm) < 4 mm",
+   "d24": "abs(s4 - 318.0 mm) < 4 mm",
+   "press": "rose(row < 340 mm)",
+   "od": "press * (abs(row - 291 mm) < 4 mm)",
+   "ou": "press * (abs(row - 316 mm) < 4 mm)",
+   "click": "round(enc / 30 deg)",
+   "patch": "if(press * (row < 230 mm), round((row - 38 mm) / 25 mm), mod(patch + click - was, 8))",
+   "was": "click",
+   "slot": "patch + 1",
+   "oct": "clamp(oct + ou - od, -1, 1)",
+   "lo": "is(oct, -1)",
+   "mid": "is(oct, 0)",
+   "hi": "is(oct, 1)",
+   "octaves": "is(patch, 1)",
+   "fifth": "is(patch, 2) + is(patch, 4) + is(patch, 5) + is(patch, 7)",
+   "major": "is(patch, 2) + is(patch, 7)",
+   "minor": "is(patch, 5)",
+   "seventh": "is(patch, 7)",
+   "gap": "if(is(patch, 3), 0.3, if(is(patch, 6), 0.14, 60)) * 1 s",
+   "note": "if(rose(d24), 72 + 12 * oct, if(rose(d23), 71 + 12 * oct, if(rose(d22), 70 + 12 * oct, if(rose(d21), 69 + 12 * oct, if(rose(d20), 68 + 12 * oct, if(rose(d19), 67 + 12 * oct, if(rose(d18), 66 + 12 * oct, if(rose(d17), 65 + 12 * oct, if(rose(d16), 64 + 12 * oct, if(rose(d15), 63 + 12 * oct, if(rose(d14), 62 + 12 * oct, if(rose(d13), 61 + 12 * oct, if(rose(d12), 60 + 12 * oct, if(rose(d11), 59 + 12 * oct, if(rose(d10), 58 + 12 * oct, if(rose(d9), 57 + 12 * oct, if(rose(d8), 56 + 12 * oct, if(rose(d7), 55 + 12 * oct, if(rose(d6), 54 + 12 * oct, if(rose(d5), 53 + 12 * oct, if(rose(d4), 52 + 12 * oct, if(rose(d3), 51 + 12 * oct, if(rose(d2), 50 + 12 * oct, if(rose(d1), 49 + 12 * oct, if(rose(d0), 48 + 12 * oct, note)))))))))))))))))))))))))",
+   "moved": "since(max(ou, od)) < 1.5 s"
+  },
+  "outputs": [
+   {
+    "sound": "note0",
+    "when": "d0",
+    "every": "gap"
+   },
+   {
+    "sound": "note1",
+    "when": "d1",
+    "every": "gap"
+   },
+   {
+    "sound": "note2",
+    "when": "d2",
+    "every": "gap"
+   },
+   {
+    "sound": "note3",
+    "when": "d3 + d0 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note4",
+    "when": "d4 + d0 * major + d1 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note5",
+    "when": "d5 + d1 * major + d2 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note6",
+    "when": "d6 + d2 * major + d3 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note7",
+    "when": "d7 + d0 * fifth + d3 * major + d4 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note8",
+    "when": "d8 + d1 * fifth + d4 * major + d5 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note9",
+    "when": "d9 + d2 * fifth + d5 * major + d6 * minor",
+    "every": "gap"
+   },
+   {
+    "sound": "note10",
+    "when": "d10 + d3 * fifth + d6 * major + d7 * minor + d0 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note11",
+    "when": "d11 + d4 * fifth + d7 * major + d8 * minor + d1 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note12",
+    "when": "d12 + d0 * octaves + d5 * fifth + d8 * major + d9 * minor + d2 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note13",
+    "when": "d13 + d1 * octaves + d6 * fifth + d9 * major + d10 * minor + d3 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note14",
+    "when": "d14 + d2 * octaves + d7 * fifth + d10 * major + d11 * minor + d4 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note15",
+    "when": "d15 + d3 * octaves + d8 * fifth + d11 * major + d12 * minor + d5 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note16",
+    "when": "d16 + d4 * octaves + d9 * fifth + d12 * major + d13 * minor + d6 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note17",
+    "when": "d17 + d5 * octaves + d10 * fifth + d13 * major + d14 * minor + d7 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note18",
+    "when": "d18 + d6 * octaves + d11 * fifth + d14 * major + d15 * minor + d8 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note19",
+    "when": "d19 + d7 * octaves + d12 * fifth + d15 * major + d16 * minor + d9 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note20",
+    "when": "d20 + d8 * octaves + d13 * fifth + d16 * major + d17 * minor + d10 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note21",
+    "when": "d21 + d9 * octaves + d14 * fifth + d17 * major + d18 * minor + d11 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note22",
+    "when": "d22 + d10 * octaves + d15 * fifth + d18 * major + d19 * minor + d12 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note23",
+    "when": "d23 + d11 * octaves + d16 * fifth + d19 * major + d20 * minor + d13 * seventh",
+    "every": "gap"
+   },
+   {
+    "sound": "note24",
+    "when": "d24 + d12 * octaves + d17 * fifth + d20 * major + d21 * minor + d14 * seventh",
+    "every": "gap"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 0)",
+    "text": "1  TINE"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 1)",
+    "text": "2  OCTAVES"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 2)",
+    "text": "3  MAJOR CHORDS"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 3)",
+    "text": "4  REPEAT"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 4)",
+    "text": "5  FIFTHS"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 5)",
+    "text": "6  MINOR CHORDS"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 6)",
+    "text": "7  FAST REPEAT"
+   },
+   {
+    "screen": "oled",
+    "when": "is(patch, 7)",
+    "text": "8  SEVENTHS"
+   },
+   {
+    "screen": "oled",
+    "when": "moved * lo",
+    "text": "OCTAVE DOWN"
+   },
+   {
+    "screen": "oled",
+    "when": "moved * mid",
+    "text": "OCTAVE 0"
+   },
+   {
+    "screen": "oled",
+    "when": "moved * hi",
+    "text": "OCTAVE UP"
+   },
+   {
+    "screen": "monitor",
+    "text": "Waiting for MIDI"
+   },
+   {
+    "screen": "monitor",
+    "when": "note > 0",
+    "text": "MIDI in: note {note}, patch {slot}"
+   }
+  ]
+ },
+ "camera": {
+  "from": [
+   "-13 deg",
+   "27 deg"
+  ],
+  "at": [
+   0,
+   "40 mm",
+   "62 mm"
+  ],
+  "span": "540 mm"
+ },
+ "scenes": [
+  {
+   "title": "Play it",
+   "duration": "11.3 s",
+   "expect": [
+    "design stays upright",
+    "travel of design under 3 mm"
+   ],
+   "inputs": [
+    "white_key.top_t <= 3 mm"
+   ],
+   "steps": [
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m",
+     "button": "Play a tune"
+    },
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_c_3",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "0.67 s",
+     "for": "0.07 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "0.94 s",
+     "for": "0.07 s",
+     "drive": "press_c_5",
+     "to": "4 deg",
+     "hold": "0.39 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_b_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_a_3",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_e_3",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "1.75 s",
+     "for": "0.07 s",
+     "drive": "press_a_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "2.02 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.39 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_f_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_f_3",
+     "to": "4 deg",
+     "hold": "0.90 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "2.83 s",
+     "for": "0.07 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "3.10 s",
+     "for": "0.07 s",
+     "drive": "press_a_4",
+     "to": "4 deg",
+     "hold": "0.39 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_d_3",
+     "to": "4 deg",
+     "hold": "0.39 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.39 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "3.91 s",
+     "for": "0.07 s",
+     "drive": "press_d_4",
+     "to": "4 deg",
+     "hold": "0.15 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_c_3",
+     "to": "4 deg",
+     "hold": "0.47 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.47 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.47 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.47 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "5.02 s",
+     "for": "0.3 s",
+     "drive": "push_patch_3",
+     "to": "-3.5 mm",
+     "grip": "cap_patch_3",
+     "button": "Pick patch 3"
+    },
+    {
+     "t": "6.42 s",
+     "for": "0.09 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.4 s",
+     "most": "0.3 N·m",
+     "button": "One-finger chords"
+    },
+    {
+     "t": "6.97 s",
+     "for": "0.09 s",
+     "drive": "press_f_4",
+     "to": "4 deg",
+     "hold": "0.4 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "7.52 s",
+     "for": "0.09 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.4 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "8.07 s",
+     "for": "0.09 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "1.2 s",
+     "most": "0.3 N·m"
+    },
+    {
+     "t": "9.72 s",
+     "for": "0.8 s",
+     "drive": "turn_patch",
+     "to": "60 deg",
+     "grip": "patch_knob",
+     "button": "Turn the dial"
+    }
+   ]
+  },
+  {
+   "title": "Lean on it",
+   "duration": "5 s",
+   "expect": [
+    "design stays upright",
+    "travel of design under 5 mm"
+   ],
+   "inputs": [
+    "base.floor_t >= 2.4 mm"
+   ],
+   "camera": {
+    "from": [
+     "-30 deg",
+     "22 deg"
+    ],
+    "at": [
+     0,
+     "10 mm",
+     "40 mm"
+    ],
+    "span": "520 mm"
+   },
+   "readouts": [
+    {
+     "name": "Push",
+     "push": true
+    },
+    {
+     "name": "Slides",
+     "travel": "design"
+    }
+   ],
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "0.6 s",
+     "push": [
+      "design",
+      "all.xmax - 25 mm",
+      "all.ymax - 25 mm",
+      "all.zmax"
+     ],
+     "force": [
+      0,
+      0,
+      "-40 N"
+     ],
+     "button": "Press a back corner"
+    },
+    {
+     "t": "2.6 s",
+     "for": "0.5 s",
+     "push": [
+      "design",
+      0,
+      "all.ymin",
+      "15 mm"
+     ],
+     "force": [
+      0,
+      "4 N",
+      0
+     ],
+     "button": "Nudge the front"
+    }
+   ]
+  }
+ ]
+}
