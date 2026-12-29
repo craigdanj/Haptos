@@ -1,0 +1,52 @@
+partdown 3
+part "Fader panel" {
+  material "PLA"
+  color "#cdd3d7"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  param thick = 3 mm in 2.8..3.2 mm "Panel thickness"
+
+  sketch plate_plan on xy { outline = rect(211.76 mm, 81.5 mm, center: [-166 mm, 40.75 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(211.76 mm, 2.4 mm, center: [-166 mm, 1.2 mm]) }
+  // Hides the key hinges and stiffens the front edge.
+  skirt = extrude(skirt_plan, 4.5 mm, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.5 mm)
+
+  sketch boss_plan on xy(-thick) { bosses = repeat(circle(d: 8 mm), at: [[-266 mm, 40 mm], [-266 mm, 68 mm], [-166 mm, 40 mm], [-166 mm, 68 mm], [-66 mm, 40 mm], [-66 mm, 68 mm]]) }
+  // Screws come up from below into these, so none show on top.
+  bosses = extrude(boss_plan, 3.5 mm, down: true)
+  inserts = hole(bosses.end, at: [[-266 mm, -40 mm], [-266 mm, -68 mm], [-166 mm, -40 mm], [-166 mm, -68 mm], [-66 mm, -40 mm], [-66 mm, -68 mm]], d: 4 mm, depth: 5.2 mm)
+
+  sketch slot_plan on plate.start { slots = repeat(rect(2.6 mm, 51 mm, corner: 1 mm), at: [[-253.5 mm, 46.5 mm], [-228.5 mm, 46.5 mm], [-203.5 mm, 46.5 mm], [-178.5 mm, 46.5 mm], [-153.5 mm, 46.5 mm], [-128.5 mm, 46.5 mm], [-103.5 mm, 46.5 mm], [-78.5 mm, 46.5 mm]]) }
+  // The levers run in these.
+  slots = cut(slot_plan)
+  sketch rail_plan on xy(-thick) { rails = repeat(rect(12 mm, 62.8 mm) - rect(9.4 mm, 60.4 mm), at: [[-253.5 mm, 46.5 mm], [-228.5 mm, 46.5 mm], [-203.5 mm, 46.5 mm], [-178.5 mm, 46.5 mm], [-153.5 mm, 46.5 mm], [-128.5 mm, 46.5 mm], [-103.5 mm, 46.5 mm], [-78.5 mm, 46.5 mm]]) }
+  // Hold each fader square.
+  rails = extrude(rail_plan, 3 mm, down: true)
+  sketch bar_boss_plan on xy(-thick) { bosses = repeat(circle(d: 8 mm), at: [[-241 mm, 27 mm], [-241 mm, 58 mm], [-166 mm, 27 mm], [-166 mm, 58 mm], [-91 mm, 27 mm], [-91 mm, 58 mm]]) }
+  // Two bars screw onto these and clamp all eight faders.
+  bar_bosses = extrude(bar_boss_plan, 6.7 mm, down: true)
+  bar_inserts = hole(bar_bosses.end, at: [[-241 mm, -27 mm], [-241 mm, -58 mm], [-166 mm, -27 mm], [-166 mm, -58 mm], [-91 mm, -27 mm], [-91 mm, -58 mm]], d: 4 mm, depth: 6 mm)
+  sketch mark_plan on plate.start { ticks = repeat(rect(4 mm, 0.7 mm), at: [[-261.1 mm, 24 mm], [-245.9 mm, 24 mm], [-261.1 mm, 46.5 mm], [-245.9 mm, 46.5 mm], [-261.1 mm, 69 mm], [-245.9 mm, 69 mm], [-236.1 mm, 24 mm], [-220.9 mm, 24 mm], [-236.1 mm, 46.5 mm], [-220.9 mm, 46.5 mm], [-236.1 mm, 69 mm], [-220.9 mm, 69 mm], [-211.1 mm, 24 mm], [-195.9 mm, 24 mm], [-211.1 mm, 46.5 mm], [-195.9 mm, 46.5 mm], [-211.1 mm, 69 mm], [-195.9 mm, 69 mm], [-186.1 mm, 24 mm], [-170.9 mm, 24 mm], [-186.1 mm, 46.5 mm], [-170.9 mm, 46.5 mm], [-186.1 mm, 69 mm], [-170.9 mm, 69 mm], [-161.1 mm, 24 mm], [-145.9 mm, 24 mm], [-161.1 mm, 46.5 mm], [-145.9 mm, 46.5 mm], [-161.1 mm, 69 mm], [-145.9 mm, 69 mm], [-136.1 mm, 24 mm], [-120.9 mm, 24 mm], [-136.1 mm, 46.5 mm], [-120.9 mm, 46.5 mm], [-136.1 mm, 69 mm], [-120.9 mm, 69 mm], [-111.1 mm, 24 mm], [-95.9 mm, 24 mm], [-111.1 mm, 46.5 mm], [-95.9 mm, 46.5 mm], [-111.1 mm, 69 mm], [-95.9 mm, 69 mm], [-86.1 mm, 24 mm], [-70.9 mm, 24 mm], [-86.1 mm, 46.5 mm], [-70.9 mm, 46.5 mm], [-86.1 mm, 69 mm], [-70.9 mm, 69 mm]]) }
+  marks = cut(mark_plan, depth: 0.4 mm)
+  color marks.floor "#8b949b"
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_mouths = axis(inserts, at: bosses.end)
+  frame bar_mouths = axis(bar_inserts, at: bar_bosses.end)
+  frame bar_front = place(origin: [-166 mm, 27 mm, -9.7 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame bar_rear = place(origin: [-166 mm, 58 mm, -9.7 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame f0 = place(origin: [-253.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f1 = place(origin: [-228.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f2 = place(origin: [-203.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f3 = place(origin: [-178.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f4 = place(origin: [-153.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f5 = place(origin: [-128.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f6 = place(origin: [-103.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame f7 = place(origin: [-78.5 mm, 46.5 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [0, 0])
+}

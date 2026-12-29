@@ -1,0 +1,14 @@
+partdown 3
+part "Fader clamp bar" {
+  material "PLA"
+  color "#e9ecee"
+  made by print(walls: 3, infill: 20)
+  or made by print(process: "SLS"), material "PA12"
+
+  sketch plan on xy { outline = rect(190 mm, 8 mm, corner: 2 mm) }
+  // Presses all eight faders up against the deck.
+  bar = extrude(plan, 4 mm, down: true)
+  screw_holes = hole(bar.start, at: [[-75 mm, 0], [0, 0], [75 mm, 0]], d: 3.4 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(bar.start, at: [0, 0])
+}

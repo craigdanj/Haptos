@@ -1,0 +1,4919 @@
+{
+ "title": "Try it",
+ "about": "Play it, mix it; sounds illustrated",
+ "show": "world",
+ "format": "4.160",
+ "physics": 8,
+ "result": "simulated",
+ "place": "desk",
+ "design": {
+  "flexible": [
+   "springs_1",
+   "springs_2",
+   "springs_3",
+   "springs_4",
+   "springs_5",
+   "encoder",
+   "switch_1",
+   "pot_1",
+   "fader_1",
+   "switch_2",
+   "pot_2",
+   "fader_2",
+   "switch_3",
+   "pot_3",
+   "fader_3",
+   "switch_4",
+   "pot_4",
+   "fader_4",
+   "switch_5",
+   "pot_5",
+   "fader_5",
+   "switch_6",
+   "pot_6",
+   "fader_6",
+   "switch_7",
+   "pot_7",
+   "fader_7",
+   "switch_8",
+   "pot_8",
+   "fader_8"
+  ]
+ },
+ "joints": {
+  "press_c_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_2": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_2": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_2": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_2": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_2": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_2": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_3": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_3": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_3": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_3": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_3": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_3": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_4": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_4": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_4": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_4": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_4": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_4": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_5": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_5": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_5": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_5": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_5": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_5": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_sharp_6": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_d_sharp_6": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_e_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_f_sharp_6": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_g_sharp_6": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_a_sharp_6": {
+   "spring": "0.0024 N·m/deg",
+   "rest": "-10.4 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_b_6": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "press_c_7": {
+   "spring": "0.0058 N·m/deg",
+   "rest": "-6.7 deg",
+   "damping": "0.00005 N·m·s/deg",
+   "sound": "plain"
+  },
+  "push_1": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_1": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_1": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_2": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_2": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_2": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_3": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_3": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_3": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_4": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_4": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_4": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_5": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_5": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_5": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_6": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_6": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_6": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_7": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_7": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_7": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "push_8": {
+   "spring": "0.1 N/mm",
+   "rest": "3 mm",
+   "damping": "0.0005 N·s/mm",
+   "sound": "plain"
+  },
+  "slide_8": {
+   "friction": "0.4 N",
+   "sound": "plain"
+  },
+  "turn_8": {
+   "friction": "0.004 N·m",
+   "sound": "plain"
+  },
+  "turn_dial": {
+   "friction": "0.006 N·m",
+   "sound": "ratchet"
+  }
+ },
+ "props": {
+  "laptop": {
+   "model": "laptop",
+   "at": [
+    "-150 mm",
+    "265 mm",
+    0
+   ]
+  },
+  "monitor": {
+   "on": "laptop",
+   "at": [
+    0,
+    "82 mm",
+    "118 mm"
+   ],
+   "turn": [
+    "72 deg",
+    0,
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "250 mm",
+      "130 mm",
+      "0.6 mm"
+     ],
+     "color": "#10202a",
+     "ink": "#ffb48a",
+     "text": "Waiting for MIDI",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "cable": {
+   "on": "design",
+   "shapes": [
+    {
+     "tube": [
+      [
+       0,
+       "80 mm",
+       "11 mm"
+      ],
+      [
+       0,
+       "100 mm",
+       "9 mm"
+      ],
+      [
+       "-10 mm",
+       "122 mm",
+       "3 mm"
+      ],
+      [
+       "15 mm",
+       "170 mm",
+       "3 mm"
+      ],
+      [
+       "25 mm",
+       "215 mm",
+       "5 mm"
+      ],
+      [
+       "5 mm",
+       "235 mm",
+       "8 mm"
+      ]
+     ],
+     "d": "4 mm",
+     "color": "#e8eaec",
+     "material": "rubber",
+     "ghost": true
+    }
+   ]
+  },
+  "mug": {
+   "model": "mug",
+   "at": [
+    "150 mm",
+    "190 mm",
+    0
+   ]
+  },
+  "headphones": {
+   "model": "headphones",
+   "at": [
+    "330 mm",
+    "200 mm",
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    "-25 deg"
+   ]
+  },
+  "oled": {
+   "on": "screen",
+   "at": [
+    0,
+    0,
+    "1.75 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "30.6 mm",
+      "16.6 mm",
+      "0.3 mm"
+     ],
+     "color": "#070b10",
+     "ink": "#f4f7f8",
+     "text": "PATCH 1",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_2": {
+   "on": "c_2",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_2": {
+   "on": "c_sharp_2",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_2": {
+   "on": "d_2",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_2": {
+   "on": "d_sharp_2",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_2": {
+   "on": "e_2",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_2": {
+   "on": "f_2",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_2": {
+   "on": "f_sharp_2",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_2": {
+   "on": "g_2",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_2": {
+   "on": "g_sharp_2",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_2": {
+   "on": "a_2",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_2": {
+   "on": "a_sharp_2",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_2": {
+   "on": "b_2",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_3": {
+   "on": "c_3",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_3": {
+   "on": "c_sharp_3",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_3": {
+   "on": "d_3",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_3": {
+   "on": "d_sharp_3",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_3": {
+   "on": "e_3",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_3": {
+   "on": "f_3",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_3": {
+   "on": "f_sharp_3",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_3": {
+   "on": "g_3",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_3": {
+   "on": "g_sharp_3",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_3": {
+   "on": "a_3",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_3": {
+   "on": "a_sharp_3",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_3": {
+   "on": "b_3",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_4": {
+   "on": "c_4",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_4": {
+   "on": "c_sharp_4",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_4": {
+   "on": "d_4",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_4": {
+   "on": "d_sharp_4",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_4": {
+   "on": "e_4",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_4": {
+   "on": "f_4",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_4": {
+   "on": "f_sharp_4",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_4": {
+   "on": "g_4",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_4": {
+   "on": "g_sharp_4",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_4": {
+   "on": "a_4",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_4": {
+   "on": "a_sharp_4",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_4": {
+   "on": "b_4",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_5": {
+   "on": "c_5",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_5": {
+   "on": "c_sharp_5",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_5": {
+   "on": "d_5",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_5": {
+   "on": "d_sharp_5",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_5": {
+   "on": "e_5",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_5": {
+   "on": "f_5",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_5": {
+   "on": "f_sharp_5",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_5": {
+   "on": "g_5",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_5": {
+   "on": "g_sharp_5",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_5": {
+   "on": "a_5",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_5": {
+   "on": "a_sharp_5",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_5": {
+   "on": "b_5",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_6": {
+   "on": "c_6",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_sharp_6": {
+   "on": "c_sharp_6",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_6": {
+   "on": "d_6",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_d_sharp_6": {
+   "on": "d_sharp_6",
+   "at": [
+    0,
+    "9 mm",
+    "837.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "43.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_e_6": {
+   "on": "e_6",
+   "at": [
+    0,
+    "9 mm",
+    "857.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "44.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_6": {
+   "on": "f_6",
+   "at": [
+    0,
+    "9 mm",
+    "877.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "45.1 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_f_sharp_6": {
+   "on": "f_sharp_6",
+   "at": [
+    0,
+    "9 mm",
+    "897.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "46.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_6": {
+   "on": "g_6",
+   "at": [
+    0,
+    "9 mm",
+    "917.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "47.2 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_g_sharp_6": {
+   "on": "g_sharp_6",
+   "at": [
+    0,
+    "9 mm",
+    "937.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "48.3 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_6": {
+   "on": "a_6",
+   "at": [
+    0,
+    "9 mm",
+    "957.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "49.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_a_sharp_6": {
+   "on": "a_sharp_6",
+   "at": [
+    0,
+    "9 mm",
+    "977.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "50.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_b_6": {
+   "on": "b_6",
+   "at": [
+    0,
+    "9 mm",
+    "997.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "51.4 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_c_7": {
+   "on": "c_7",
+   "at": [
+    0,
+    "9 mm",
+    "817.0 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "42.0 mm",
+      "10 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_1": {
+   "on": "button_1",
+   "at": [
+    0,
+    "-13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_2": {
+   "on": "button_2",
+   "at": [
+    0,
+    "-13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_3": {
+   "on": "button_3",
+   "at": [
+    0,
+    "-13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_4": {
+   "on": "button_4",
+   "at": [
+    0,
+    "-13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_5": {
+   "on": "button_5",
+   "at": [
+    "13 mm",
+    "13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_6": {
+   "on": "button_6",
+   "at": [
+    "13 mm",
+    "13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_7": {
+   "on": "button_7",
+   "at": [
+    "13 mm",
+    "13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  },
+  "flag_button_8": {
+   "on": "button_8",
+   "at": [
+    "13 mm",
+    "13 mm",
+    "602 mm"
+   ],
+   "opacity": 0.01,
+   "shapes": [
+    {
+     "box": [
+      "4 mm",
+      "6 mm",
+      "4 mm"
+     ],
+     "ghost": true
+    }
+   ]
+  }
+ },
+ "grips": {
+  "knob_1": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_1": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_2": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_2": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "button_3": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "4 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_3": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_3": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_4": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_4": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_5": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_5": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "button_6": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "4 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_6": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_6": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_7": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_7": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "knob_8": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "9 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  },
+  "fader_cap_8": {
+   "kind": "finger",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.5,
+    0.85
+   ]
+  },
+  "dial": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    "10 mm"
+   ],
+   "from": [
+    0,
+    -0.45,
+    0.9
+   ],
+   "thumb": [
+    -1,
+    0,
+    0
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "-14 deg",
+   "30 deg"
+  ],
+  "at": [
+   "10 mm",
+   "30 mm",
+   "50 mm"
+  ],
+  "span": "960 mm"
+ },
+ "sounds": {
+  "note12": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "130.81 Hz",
+    "level": [
+     0.156,
+     0.101,
+     0.062,
+     0.031,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "261.63 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note13": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "138.59 Hz",
+    "level": [
+     0.154,
+     0.1,
+     0.062,
+     0.031,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "277.18 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note14": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "146.83 Hz",
+    "level": [
+     0.153,
+     0.1,
+     0.061,
+     0.031,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "293.66 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note15": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "155.56 Hz",
+    "level": [
+     0.152,
+     0.099,
+     0.061,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "311.13 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note16": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "164.81 Hz",
+    "level": [
+     0.151,
+     0.098,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "329.63 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note17": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "174.61 Hz",
+    "level": [
+     0.15,
+     0.097,
+     0.06,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "349.23 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note18": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "185.00 Hz",
+    "level": [
+     0.148,
+     0.096,
+     0.059,
+     0.03,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "369.99 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note19": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "196.00 Hz",
+    "level": [
+     0.147,
+     0.096,
+     0.059,
+     0.029,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "392.00 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note20": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "207.65 Hz",
+    "level": [
+     0.146,
+     0.095,
+     0.058,
+     0.029,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "415.30 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note21": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "220.00 Hz",
+    "level": [
+     0.145,
+     0.094,
+     0.058,
+     0.029,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "440.00 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note22": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "233.08 Hz",
+    "level": [
+     0.144,
+     0.093,
+     0.057,
+     0.029,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "466.16 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note23": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "246.94 Hz",
+    "level": [
+     0.142,
+     0.093,
+     0.057,
+     0.028,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "493.88 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note24": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "261.63 Hz",
+    "level": [
+     0.141,
+     0.092,
+     0.056,
+     0.028,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "523.25 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note25": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "277.18 Hz",
+    "level": [
+     0.14,
+     0.091,
+     0.056,
+     0.028,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "554.37 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note26": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "293.66 Hz",
+    "level": [
+     0.139,
+     0.09,
+     0.056,
+     0.028,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "587.33 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note27": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "311.13 Hz",
+    "level": [
+     0.138,
+     0.089,
+     0.055,
+     0.028,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "622.25 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note28": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "329.63 Hz",
+    "level": [
+     0.136,
+     0.089,
+     0.055,
+     0.027,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "659.26 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note29": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "349.23 Hz",
+    "level": [
+     0.135,
+     0.088,
+     0.054,
+     0.027,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "698.46 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note30": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "369.99 Hz",
+    "level": [
+     0.134,
+     0.087,
+     0.054,
+     0.027,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "739.99 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note31": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "392.00 Hz",
+    "level": [
+     0.133,
+     0.086,
+     0.053,
+     0.027,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "783.99 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note32": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "415.30 Hz",
+    "level": [
+     0.132,
+     0.086,
+     0.053,
+     0.026,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "830.61 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note33": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "440.00 Hz",
+    "level": [
+     0.13,
+     0.085,
+     0.052,
+     0.026,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "880.00 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note34": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "466.16 Hz",
+    "level": [
+     0.129,
+     0.084,
+     0.052,
+     0.026,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "932.33 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note35": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "493.88 Hz",
+    "level": [
+     0.128,
+     0.083,
+     0.051,
+     0.026,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "987.77 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note36": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "523.25 Hz",
+    "level": [
+     0.127,
+     0.082,
+     0.051,
+     0.025,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1046.50 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note37": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "554.37 Hz",
+    "level": [
+     0.126,
+     0.082,
+     0.05,
+     0.025,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1108.73 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note38": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "587.33 Hz",
+    "level": [
+     0.124,
+     0.081,
+     0.05,
+     0.025,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1174.66 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note39": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "622.25 Hz",
+    "level": [
+     0.123,
+     0.08,
+     0.049,
+     0.025,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1244.51 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note40": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "659.26 Hz",
+    "level": [
+     0.122,
+     0.079,
+     0.049,
+     0.024,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1318.51 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note41": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "698.46 Hz",
+    "level": [
+     0.121,
+     0.079,
+     0.048,
+     0.024,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1396.91 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note42": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "739.99 Hz",
+    "level": [
+     0.12,
+     0.078,
+     0.048,
+     0.024,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1479.98 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note43": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "783.99 Hz",
+    "level": [
+     0.118,
+     0.077,
+     0.047,
+     0.024,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1567.98 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note44": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "830.61 Hz",
+    "level": [
+     0.117,
+     0.076,
+     0.047,
+     0.023,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1661.22 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note45": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "880.00 Hz",
+    "level": [
+     0.116,
+     0.075,
+     0.046,
+     0.023,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1760.00 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note46": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "932.33 Hz",
+    "level": [
+     0.115,
+     0.075,
+     0.046,
+     0.023,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1864.66 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note47": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "987.77 Hz",
+    "level": [
+     0.114,
+     0.074,
+     0.045,
+     0.023,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "1975.53 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ],
+  "note48": [
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "1.7 s",
+    "frequency": "1046.50 Hz",
+    "level": [
+     0.112,
+     0.073,
+     0.045,
+     0.022,
+     0
+    ]
+   },
+   {
+    "wave": "sine",
+    "t": [
+     0
+    ],
+    "for": "0.6 s",
+    "frequency": "2093.00 Hz",
+    "level": [
+     0.045,
+     0.018,
+     0
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "title": "Play it",
+   "duration": "19 s",
+   "expect": [
+    "design stays upright",
+    "travel of design under 3 mm"
+   ],
+   "inputs": [
+    "white_key.top_t <= 2.6 mm"
+   ],
+   "electronics": {
+    "sensors": {
+     "l0": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-42.7 mm",
+       "815.1 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l1": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-44.0 mm",
+       "835.0 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l2": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-45.3 mm",
+       "855.0 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l3": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-46.6 mm",
+       "874.9 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l4": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-47.9 mm",
+       "894.9 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l5": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-49.2 mm",
+       "914.8 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l6": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-50.5 mm",
+       "934.8 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l7": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-51.8 mm",
+       "954.7 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l8": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-53.1 mm",
+       "974.7 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "l9": {
+      "distance": [
+       "design",
+       "-500.0 mm",
+       "-54.4 mm",
+       "994.6 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "1000 mm"
+     },
+     "pad": {
+      "distance": [
+       "deck_pads",
+       "210 mm",
+       "43 mm",
+       "599 mm"
+      ],
+      "toward": [
+       1,
+       0,
+       0
+      ],
+      "reach": "150 mm"
+     },
+     "enc": {
+      "joint": "turn_dial"
+     }
+    },
+    "loop": {
+     "p0": "if(abs(l0 - 909.2 mm) < 5 mm, 60, if(abs(l0 - 768.2 mm) < 5 mm, 50, if(abs(l0 - 627.2 mm) < 5 mm, 40, if(abs(l0 - 494.6 mm) < 5 mm, 30, if(abs(l0 - 357.0 mm) < 5 mm, 20, if(abs(l0 - 219.4 mm) < 5 mm, 10, if(abs(l0 - 86.8 mm) < 5 mm, 0, -1)))))))",
+     "p1": "if(abs(l1 - 782.4 mm) < 5 mm, 51, if(abs(l1 - 650.8 mm) < 5 mm, 41, if(abs(l1 - 509.8 mm) < 5 mm, 31, if(abs(l1 - 368.8 mm) < 5 mm, 21, if(abs(l1 - 227.8 mm) < 5 mm, 11, if(abs(l1 - 96.1 mm) < 5 mm, 1, -1))))))",
+     "p2": "if(abs(l2 - 791.8 mm) < 5 mm, 52, if(abs(l2 - 659.1 mm) < 5 mm, 42, if(abs(l2 - 521.5 mm) < 5 mm, 32, if(abs(l2 - 383.9 mm) < 5 mm, 22, if(abs(l2 - 251.2 mm) < 5 mm, 12, if(abs(l2 - 110.2 mm) < 5 mm, 2, -1))))))",
+     "p3": "if(abs(l3 - 815.2 mm) < 5 mm, 53, if(abs(l3 - 674.2 mm) < 5 mm, 43, if(abs(l3 - 533.2 mm) < 5 mm, 33, if(abs(l3 - 392.2 mm) < 5 mm, 23, if(abs(l3 - 260.6 mm) < 5 mm, 13, if(abs(l3 - 124.4 mm) < 5 mm, 3, -1))))))",
+     "p4": "if(abs(l4 - 823.6 mm) < 5 mm, 54, if(abs(l4 - 686.0 mm) < 5 mm, 44, if(abs(l4 - 548.4 mm) < 5 mm, 34, if(abs(l4 - 415.8 mm) < 5 mm, 24, if(abs(l4 - 274.8 mm) < 5 mm, 14, if(abs(l4 - 133.8 mm) < 5 mm, 4, -1))))))",
+     "p5": "if(abs(l5 - 838.8 mm) < 5 mm, 55, if(abs(l5 - 697.8 mm) < 5 mm, 45, if(abs(l5 - 556.8 mm) < 5 mm, 35, if(abs(l5 - 425.1 mm) < 5 mm, 25, if(abs(l5 - 288.9 mm) < 5 mm, 15, if(abs(l5 - 157.2 mm) < 5 mm, 5, -1))))))",
+     "p6": "if(abs(l6 - 850.5 mm) < 5 mm, 56, if(abs(l6 - 712.9 mm) < 5 mm, 46, if(abs(l6 - 580.2 mm) < 5 mm, 36, if(abs(l6 - 439.2 mm) < 5 mm, 26, if(abs(l6 - 298.2 mm) < 5 mm, 16, if(abs(l6 - 165.6 mm) < 5 mm, 6, -1))))))",
+     "p7": "if(abs(l7 - 862.2 mm) < 5 mm, 57, if(abs(l7 - 721.2 mm) < 5 mm, 47, if(abs(l7 - 589.6 mm) < 5 mm, 37, if(abs(l7 - 453.4 mm) < 5 mm, 27, if(abs(l7 - 321.8 mm) < 5 mm, 17, if(abs(l7 - 180.8 mm) < 5 mm, 7, -1))))))",
+     "p8": "if(abs(l8 - 877.4 mm) < 5 mm, 58, if(abs(l8 - 744.8 mm) < 5 mm, 48, if(abs(l8 - 603.8 mm) < 5 mm, 38, if(abs(l8 - 462.8 mm) < 5 mm, 28, if(abs(l8 - 330.1 mm) < 5 mm, 18, if(abs(l8 - 192.5 mm) < 5 mm, 8, -1))))))",
+     "p9": "if(abs(l9 - 885.8 mm) < 5 mm, 59, if(abs(l9 - 754.1 mm) < 5 mm, 49, if(abs(l9 - 617.9 mm) < 5 mm, 39, if(abs(l9 - 486.2 mm) < 5 mm, 29, if(abs(l9 - 345.2 mm) < 5 mm, 19, if(abs(l9 - 204.2 mm) < 5 mm, 9, -1))))))",
+     "press": "rose(pad < 140 mm)",
+     "spot": "round((pad - 25.5 mm) / 13 mm)",
+     "click": "round(enc / 30 deg)",
+     "patch": "if(press, if(mod(spot, 2) < 0.5, spot / 2, 4 + (spot - 1) / 2), mod(patch + was - click, 8))",
+     "was": "click",
+     "slot": "patch + 1",
+     "octaves": "is(patch, 1)",
+     "fifth": "is(patch, 2) + is(patch, 4) + is(patch, 5) + is(patch, 7)",
+     "major": "is(patch, 2) + is(patch, 7)",
+     "minor": "is(patch, 5)",
+     "seventh": "is(patch, 7)",
+     "gap": "if(is(patch, 3), 0.3, if(is(patch, 6), 0.14, 60)) * 1 s",
+     "note": "if((p9 > -1) * (abs(p9 - q9) > 0), 36 + p9, if((p8 > -1) * (abs(p8 - q8) > 0), 36 + p8, if((p7 > -1) * (abs(p7 - q7) > 0), 36 + p7, if((p6 > -1) * (abs(p6 - q6) > 0), 36 + p6, if((p5 > -1) * (abs(p5 - q5) > 0), 36 + p5, if((p4 > -1) * (abs(p4 - q4) > 0), 36 + p4, if((p3 > -1) * (abs(p3 - q3) > 0), 36 + p3, if((p2 > -1) * (abs(p2 - q2) > 0), 36 + p2, if((p1 > -1) * (abs(p1 - q1) > 0), 36 + p1, if((p0 > -1) * (abs(p0 - q0) > 0), 36 + p0, note))))))))))",
+     "q0": "p0",
+     "q1": "p1",
+     "q2": "p2",
+     "q3": "p3",
+     "q4": "p4",
+     "q5": "p5",
+     "q6": "p6",
+     "q7": "p7",
+     "q8": "p8",
+     "q9": "p9"
+    },
+    "outputs": [
+     {
+      "sound": "note12",
+      "when": "is(p0, 0) + is(p2, 12)",
+      "every": "gap"
+     },
+     {
+      "sound": "note13",
+      "when": "is(p1, 1) + is(p3, 13)",
+      "every": "gap"
+     },
+     {
+      "sound": "note14",
+      "when": "is(p2, 2) + is(p4, 14)",
+      "every": "gap"
+     },
+     {
+      "sound": "note15",
+      "when": "is(p3, 3) + is(p5, 15) + (is(p0, 0) + is(p2, 12)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note16",
+      "when": "is(p4, 4) + is(p6, 16) + (is(p0, 0) + is(p2, 12)) * major + (is(p1, 1) + is(p3, 13)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note17",
+      "when": "is(p5, 5) + is(p7, 17) + (is(p1, 1) + is(p3, 13)) * major + (is(p2, 2) + is(p4, 14)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note18",
+      "when": "is(p6, 6) + is(p8, 18) + (is(p2, 2) + is(p4, 14)) * major + (is(p3, 3) + is(p5, 15)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note19",
+      "when": "is(p7, 7) + is(p9, 19) + (is(p0, 0) + is(p2, 12)) * fifth + (is(p3, 3) + is(p5, 15)) * major + (is(p4, 4) + is(p6, 16)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note20",
+      "when": "is(p8, 8) + is(p0, 20) + (is(p1, 1) + is(p3, 13)) * fifth + (is(p4, 4) + is(p6, 16)) * major + (is(p5, 5) + is(p7, 17)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note21",
+      "when": "is(p9, 9) + is(p1, 21) + (is(p2, 2) + is(p4, 14)) * fifth + (is(p5, 5) + is(p7, 17)) * major + (is(p6, 6) + is(p8, 18)) * minor",
+      "every": "gap"
+     },
+     {
+      "sound": "note22",
+      "when": "is(p0, 10) + is(p2, 22) + (is(p3, 3) + is(p5, 15)) * fifth + (is(p6, 6) + is(p8, 18)) * major + (is(p7, 7) + is(p9, 19)) * minor + (is(p0, 0) + is(p2, 12)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note23",
+      "when": "is(p1, 11) + is(p3, 23) + (is(p4, 4) + is(p6, 16)) * fifth + (is(p7, 7) + is(p9, 19)) * major + (is(p8, 8) + is(p0, 20)) * minor + (is(p1, 1) + is(p3, 13)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note24",
+      "when": "is(p4, 24) + (is(p0, 0) + is(p2, 12)) * octaves + (is(p5, 5) + is(p7, 17)) * fifth + (is(p8, 8) + is(p0, 20)) * major + (is(p9, 9) + is(p1, 21)) * minor + (is(p2, 2) + is(p4, 14)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note25",
+      "when": "is(p5, 25) + (is(p1, 1) + is(p3, 13)) * octaves + (is(p6, 6) + is(p8, 18)) * fifth + (is(p9, 9) + is(p1, 21)) * major + (is(p0, 10) + is(p2, 22)) * minor + (is(p3, 3) + is(p5, 15)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note26",
+      "when": "is(p6, 26) + (is(p2, 2) + is(p4, 14)) * octaves + (is(p7, 7) + is(p9, 19)) * fifth + (is(p0, 10) + is(p2, 22)) * major + (is(p1, 11) + is(p3, 23)) * minor + (is(p4, 4) + is(p6, 16)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note27",
+      "when": "is(p7, 27) + (is(p3, 3) + is(p5, 15)) * octaves + (is(p8, 8) + is(p0, 20)) * fifth + (is(p1, 11) + is(p3, 23)) * major + (is(p4, 24)) * minor + (is(p5, 5) + is(p7, 17)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note28",
+      "when": "is(p8, 28) + (is(p4, 4) + is(p6, 16)) * octaves + (is(p9, 9) + is(p1, 21)) * fifth + (is(p4, 24)) * major + (is(p5, 25)) * minor + (is(p6, 6) + is(p8, 18)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note29",
+      "when": "is(p9, 29) + (is(p5, 5) + is(p7, 17)) * octaves + (is(p0, 10) + is(p2, 22)) * fifth + (is(p5, 25)) * major + (is(p6, 26)) * minor + (is(p7, 7) + is(p9, 19)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note30",
+      "when": "is(p0, 30) + (is(p6, 6) + is(p8, 18)) * octaves + (is(p1, 11) + is(p3, 23)) * fifth + (is(p6, 26)) * major + (is(p7, 27)) * minor + (is(p8, 8) + is(p0, 20)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note31",
+      "when": "is(p1, 31) + (is(p7, 7) + is(p9, 19)) * octaves + (is(p4, 24)) * fifth + (is(p7, 27)) * major + (is(p8, 28)) * minor + (is(p9, 9) + is(p1, 21)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note32",
+      "when": "is(p2, 32) + (is(p8, 8) + is(p0, 20)) * octaves + (is(p5, 25)) * fifth + (is(p8, 28)) * major + (is(p9, 29)) * minor + (is(p0, 10) + is(p2, 22)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note33",
+      "when": "is(p3, 33) + (is(p9, 9) + is(p1, 21)) * octaves + (is(p6, 26)) * fifth + (is(p9, 29)) * major + (is(p0, 30)) * minor + (is(p1, 11) + is(p3, 23)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note34",
+      "when": "is(p4, 34) + (is(p0, 10) + is(p2, 22)) * octaves + (is(p7, 27)) * fifth + (is(p0, 30)) * major + (is(p1, 31)) * minor + (is(p4, 24)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note35",
+      "when": "is(p5, 35) + (is(p1, 11) + is(p3, 23)) * octaves + (is(p8, 28)) * fifth + (is(p1, 31)) * major + (is(p2, 32)) * minor + (is(p5, 25)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note36",
+      "when": "is(p6, 36) + (is(p4, 24)) * octaves + (is(p9, 29)) * fifth + (is(p2, 32)) * major + (is(p3, 33)) * minor + (is(p6, 26)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note37",
+      "when": "is(p7, 37) + is(p9, 49) + (is(p5, 25)) * octaves + (is(p0, 30)) * fifth + (is(p3, 33)) * major + (is(p4, 34)) * minor + (is(p7, 27)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note38",
+      "when": "is(p8, 38) + is(p0, 50) + (is(p6, 26)) * octaves + (is(p1, 31)) * fifth + (is(p4, 34)) * major + (is(p5, 35)) * minor + (is(p8, 28)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note39",
+      "when": "is(p9, 39) + is(p1, 51) + (is(p7, 27)) * octaves + (is(p2, 32)) * fifth + (is(p5, 35)) * major + (is(p6, 36)) * minor + (is(p9, 29)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note40",
+      "when": "is(p0, 40) + is(p2, 52) + (is(p8, 28)) * octaves + (is(p3, 33)) * fifth + (is(p6, 36)) * major + (is(p7, 37) + is(p9, 49)) * minor + (is(p0, 30)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note41",
+      "when": "is(p1, 41) + is(p3, 53) + (is(p9, 29)) * octaves + (is(p4, 34)) * fifth + (is(p7, 37) + is(p9, 49)) * major + (is(p8, 38) + is(p0, 50)) * minor + (is(p1, 31)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note42",
+      "when": "is(p2, 42) + is(p4, 54) + (is(p0, 30)) * octaves + (is(p5, 35)) * fifth + (is(p8, 38) + is(p0, 50)) * major + (is(p9, 39) + is(p1, 51)) * minor + (is(p2, 32)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note43",
+      "when": "is(p3, 43) + is(p5, 55) + (is(p1, 31)) * octaves + (is(p6, 36)) * fifth + (is(p9, 39) + is(p1, 51)) * major + (is(p0, 40) + is(p2, 52)) * minor + (is(p3, 33)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note44",
+      "when": "is(p4, 44) + is(p6, 56) + (is(p2, 32)) * octaves + (is(p7, 37) + is(p9, 49)) * fifth + (is(p0, 40) + is(p2, 52)) * major + (is(p1, 41) + is(p3, 53)) * minor + (is(p4, 34)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note45",
+      "when": "is(p5, 45) + is(p7, 57) + (is(p3, 33)) * octaves + (is(p8, 38) + is(p0, 50)) * fifth + (is(p1, 41) + is(p3, 53)) * major + (is(p2, 42) + is(p4, 54)) * minor + (is(p5, 35)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note46",
+      "when": "is(p6, 46) + is(p8, 58) + (is(p4, 34)) * octaves + (is(p9, 39) + is(p1, 51)) * fifth + (is(p2, 42) + is(p4, 54)) * major + (is(p3, 43) + is(p5, 55)) * minor + (is(p6, 36)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note47",
+      "when": "is(p7, 47) + is(p9, 59) + (is(p5, 35)) * octaves + (is(p0, 40) + is(p2, 52)) * fifth + (is(p3, 43) + is(p5, 55)) * major + (is(p4, 44) + is(p6, 56)) * minor + (is(p7, 37) + is(p9, 49)) * seventh",
+      "every": "gap"
+     },
+     {
+      "sound": "note48",
+      "when": "is(p8, 48) + is(p0, 60) + (is(p6, 36)) * octaves + (is(p1, 41) + is(p3, 53)) * fifth + (is(p4, 44) + is(p6, 56)) * major + (is(p5, 45) + is(p7, 57)) * minor + (is(p8, 38) + is(p0, 50)) * seventh",
+      "every": "gap"
+     },
+     {
+      "screen": "oled",
+      "text": "PATCH {slot}"
+     },
+     {
+      "screen": "monitor",
+      "text": "Waiting for MIDI"
+     },
+     {
+      "screen": "monitor",
+      "when": "note > 0",
+      "text": "MIDI in: note {note}, patch {slot}"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_c_3",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m",
+     "button": "Play a tune"
+    },
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_e_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "0.40 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "0.67 s",
+     "for": "0.07 s",
+     "drive": "press_g_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "0.94 s",
+     "for": "0.07 s",
+     "drive": "press_c_6",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_a_2",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_b_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "1.48 s",
+     "for": "0.07 s",
+     "drive": "press_e_3",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "1.75 s",
+     "for": "0.07 s",
+     "drive": "press_a_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.02 s",
+     "for": "0.07 s",
+     "drive": "press_e_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_a_3",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_c_3",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_f_2",
+     "to": "4 deg",
+     "hold": "0.85 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.56 s",
+     "for": "0.07 s",
+     "drive": "press_f_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "2.83 s",
+     "for": "0.07 s",
+     "drive": "press_g_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.10 s",
+     "for": "0.07 s",
+     "drive": "press_a_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_b_3",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_d_3",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_g_2",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.64 s",
+     "for": "0.07 s",
+     "drive": "press_g_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "3.91 s",
+     "for": "0.07 s",
+     "drive": "press_d_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_c_2",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_c_5",
+     "to": "4 deg",
+     "hold": "0.16 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "4.18 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.42 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "5.60 s",
+     "for": "0.07 s",
+     "drive": "press_c_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m",
+     "button": "Run up the keys"
+    },
+    {
+     "t": "5.67 s",
+     "for": "0.07 s",
+     "drive": "press_d_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "5.74 s",
+     "for": "0.07 s",
+     "drive": "press_e_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "5.81 s",
+     "for": "0.07 s",
+     "drive": "press_f_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "5.88 s",
+     "for": "0.07 s",
+     "drive": "press_g_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "5.95 s",
+     "for": "0.07 s",
+     "drive": "press_a_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.02 s",
+     "for": "0.07 s",
+     "drive": "press_b_3",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.09 s",
+     "for": "0.07 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.16 s",
+     "for": "0.07 s",
+     "drive": "press_d_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.23 s",
+     "for": "0.07 s",
+     "drive": "press_e_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.30 s",
+     "for": "0.07 s",
+     "drive": "press_f_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.37 s",
+     "for": "0.07 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.44 s",
+     "for": "0.07 s",
+     "drive": "press_a_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.51 s",
+     "for": "0.07 s",
+     "drive": "press_b_4",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.58 s",
+     "for": "0.07 s",
+     "drive": "press_c_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.65 s",
+     "for": "0.07 s",
+     "drive": "press_d_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.72 s",
+     "for": "0.07 s",
+     "drive": "press_e_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.79 s",
+     "for": "0.07 s",
+     "drive": "press_f_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.86 s",
+     "for": "0.07 s",
+     "drive": "press_g_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "6.93 s",
+     "for": "0.07 s",
+     "drive": "press_a_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "7.00 s",
+     "for": "0.07 s",
+     "drive": "press_b_5",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "7.07 s",
+     "for": "0.07 s",
+     "drive": "press_c_6",
+     "to": "4 deg",
+     "hold": "0.14 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "8.4 s",
+     "for": "0.8 s",
+     "drive": "slide_3",
+     "to": "18 mm",
+     "grip": "fader_cap_3",
+     "button": "Push a fader"
+    },
+    {
+     "t": "10.2 s",
+     "for": "0.8 s",
+     "drive": "turn_4",
+     "to": "-110 deg",
+     "grip": "knob_4",
+     "button": "Turn a knob"
+    },
+    {
+     "t": "12 s",
+     "for": "0.3 s",
+     "drive": "push_3",
+     "to": "-3 mm",
+     "grip": "button_3",
+     "button": "Pick patch 3"
+    },
+    {
+     "t": "13.40 s",
+     "for": "0.07 s",
+     "drive": "press_c_4",
+     "to": "4 deg",
+     "hold": "0.40 s",
+     "most": "0.4 N·m",
+     "button": "One-finger chords"
+    },
+    {
+     "t": "13.95 s",
+     "for": "0.07 s",
+     "drive": "press_f_4",
+     "to": "4 deg",
+     "hold": "0.40 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "14.50 s",
+     "for": "0.07 s",
+     "drive": "press_g_4",
+     "to": "4 deg",
+     "hold": "0.40 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "15.05 s",
+     "for": "0.07 s",
+     "drive": "press_c_5",
+     "to": "4 deg",
+     "hold": "1.10 s",
+     "most": "0.4 N·m"
+    },
+    {
+     "t": "16.0 s",
+     "for": "0.3 s",
+     "drive": "push_6",
+     "to": "-3 mm",
+     "grip": "button_6",
+     "button": "Pick patch 6"
+    },
+    {
+     "t": "17.2 s",
+     "for": "0.8 s",
+     "drive": "turn_dial",
+     "to": "-60 deg",
+     "grip": "dial",
+     "button": "Turn the dial"
+    }
+   ]
+  },
+  {
+   "title": "Ride the faders",
+   "duration": "7 s",
+   "expect": [
+    "design stays upright",
+    "travel of design under 3 mm",
+    "joint of slide_3 over 15 mm"
+   ],
+   "inputs": [
+    "fader_cap.width <= 14 mm"
+   ],
+   "camera": {
+    "from": [
+     "-8 deg",
+     "30 deg"
+    ],
+    "at": [
+     "-130 mm",
+     "120 mm",
+     "70 mm"
+    ],
+    "span": "620 mm"
+   },
+   "props": {
+    "flag_c_2": null,
+    "flag_c_sharp_2": null,
+    "flag_d_2": null,
+    "flag_d_sharp_2": null,
+    "flag_e_2": null,
+    "flag_f_2": null,
+    "flag_f_sharp_2": null,
+    "flag_g_2": null,
+    "flag_g_sharp_2": null,
+    "flag_a_2": null,
+    "flag_a_sharp_2": null,
+    "flag_b_2": null,
+    "flag_c_3": null,
+    "flag_c_sharp_3": null,
+    "flag_d_3": null,
+    "flag_d_sharp_3": null,
+    "flag_e_3": null,
+    "flag_f_3": null,
+    "flag_f_sharp_3": null,
+    "flag_g_3": null,
+    "flag_g_sharp_3": null,
+    "flag_a_3": null,
+    "flag_a_sharp_3": null,
+    "flag_b_3": null,
+    "flag_c_4": null,
+    "flag_c_sharp_4": null,
+    "flag_d_4": null,
+    "flag_d_sharp_4": null,
+    "flag_e_4": null,
+    "flag_f_4": null,
+    "flag_f_sharp_4": null,
+    "flag_g_4": null,
+    "flag_g_sharp_4": null,
+    "flag_a_4": null,
+    "flag_a_sharp_4": null,
+    "flag_b_4": null,
+    "flag_c_5": null,
+    "flag_c_sharp_5": null,
+    "flag_d_5": null,
+    "flag_d_sharp_5": null,
+    "flag_e_5": null,
+    "flag_f_5": null,
+    "flag_f_sharp_5": null,
+    "flag_g_5": null,
+    "flag_g_sharp_5": null,
+    "flag_a_5": null,
+    "flag_a_sharp_5": null,
+    "flag_b_5": null,
+    "flag_c_6": null,
+    "flag_c_sharp_6": null,
+    "flag_d_6": null,
+    "flag_d_sharp_6": null,
+    "flag_e_6": null,
+    "flag_f_6": null,
+    "flag_f_sharp_6": null,
+    "flag_g_6": null,
+    "flag_g_sharp_6": null,
+    "flag_a_6": null,
+    "flag_a_sharp_6": null,
+    "flag_b_6": null,
+    "flag_c_7": null,
+    "flag_button_1": null,
+    "flag_button_2": null,
+    "flag_button_3": null,
+    "flag_button_4": null,
+    "flag_button_5": null,
+    "flag_button_6": null,
+    "flag_button_7": null,
+    "flag_button_8": null,
+    "level_1": {
+     "on": "monitor",
+     "at": [
+      "-98.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.81,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_2": {
+     "on": "monitor",
+     "at": [
+      "-70.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.59,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_3": {
+     "on": "monitor",
+     "at": [
+      "-42.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.37,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_4": {
+     "on": "monitor",
+     "at": [
+      "-14.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.14,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_5": {
+     "on": "monitor",
+     "at": [
+      "14.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.3,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_6": {
+     "on": "monitor",
+     "at": [
+      "42.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.57,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_7": {
+     "on": "monitor",
+     "at": [
+      "70.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.77,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "level_8": {
+     "on": "monitor",
+     "at": [
+      "98.0 mm",
+      "-46 mm",
+      "0.9 mm"
+     ],
+     "scale": [
+      1,
+      0.46,
+      1
+     ],
+     "shapes": [
+      {
+       "box": [
+        "16 mm",
+        "84 mm",
+        "0.6 mm"
+       ],
+       "at": [
+        0,
+        "42 mm",
+        0
+       ],
+       "color": "#ff6a1f",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    },
+    "monitor": {
+     "on": "laptop",
+     "at": [
+      0,
+      "82 mm",
+      "118 mm"
+     ],
+     "turn": [
+      "72 deg",
+      0,
+      0
+     ],
+     "shapes": [
+      {
+       "box": [
+        "250 mm",
+        "130 mm",
+        "0.6 mm"
+       ],
+       "color": "#10202a",
+       "ink": "#ffb48a",
+       "text": "",
+       "finish": "glow",
+       "ghost": true
+      }
+     ]
+    }
+   },
+   "electronics": {
+    "sensors": {
+     "f1": {
+      "joint": "slide_1"
+     },
+     "f2": {
+      "joint": "slide_2"
+     },
+     "f3": {
+      "joint": "slide_3"
+     },
+     "f4": {
+      "joint": "slide_4"
+     },
+     "f5": {
+      "joint": "slide_5"
+     },
+     "f6": {
+      "joint": "slide_6"
+     },
+     "f7": {
+      "joint": "slide_7"
+     },
+     "f8": {
+      "joint": "slide_8"
+     }
+    },
+    "loop": {
+     "v1": "round((f1 + 22.5 mm) / 45 mm * 127)",
+     "v2": "round((f2 + 22.5 mm) / 45 mm * 127)",
+     "v3": "round((f3 + 22.5 mm) / 45 mm * 127)",
+     "v4": "round((f4 + 22.5 mm) / 45 mm * 127)",
+     "v5": "round((f5 + 22.5 mm) / 45 mm * 127)",
+     "v6": "round((f6 + 22.5 mm) / 45 mm * 127)",
+     "v7": "round((f7 + 22.5 mm) / 45 mm * 127)",
+     "v8": "round((f8 + 22.5 mm) / 45 mm * 127)",
+     "who": "if(time < 0.3 s, 0, if(abs(v8 - o8) > 0, 8, if(abs(v7 - o7) > 0, 7, if(abs(v6 - o6) > 0, 6, if(abs(v5 - o5) > 0, 5, if(abs(v4 - o4) > 0, 4, if(abs(v3 - o3) > 0, 3, if(abs(v2 - o2) > 0, 2, if(abs(v1 - o1) > 0, 1, who)))))))))",
+     "val": "if(is(who, 8), v8, if(is(who, 7), v7, if(is(who, 6), v6, if(is(who, 5), v5, if(is(who, 4), v4, if(is(who, 3), v3, if(is(who, 2), v2, if(is(who, 1), v1, 0))))))))",
+     "o1": "v1",
+     "o2": "v2",
+     "o3": "v3",
+     "o4": "v4",
+     "o5": "v5",
+     "o6": "v6",
+     "o7": "v7",
+     "o8": "v8",
+     "cc": "who + 101"
+    },
+    "outputs": [
+     {
+      "change": "level_1",
+      "scale": [
+       1,
+       "max(v1 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_2",
+      "scale": [
+       1,
+       "max(v2 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_3",
+      "scale": [
+       1,
+       "max(v3 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_4",
+      "scale": [
+       1,
+       "max(v4 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_5",
+      "scale": [
+       1,
+       "max(v5 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_6",
+      "scale": [
+       1,
+       "max(v6 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_7",
+      "scale": [
+       1,
+       "max(v7 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "change": "level_8",
+      "scale": [
+       1,
+       "max(v8 / 127, 0.02)",
+       1
+      ]
+     },
+     {
+      "screen": "oled",
+      "text": "PATCH 1"
+     },
+     {
+      "screen": "oled",
+      "when": "who > 0",
+      "text": "FADER {who}  {val}"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "0.6 s",
+     "drive": "slide_1",
+     "to": "-14 mm",
+     "grip": "fader_cap_1",
+     "button": "Mix with the faders"
+    },
+    {
+     "t": "1.8 s",
+     "for": "0.6 s",
+     "drive": "slide_3",
+     "to": "18 mm",
+     "grip": "fader_cap_3"
+    },
+    {
+     "t": "3.0 s",
+     "for": "0.6 s",
+     "drive": "slide_4",
+     "to": "10 mm",
+     "grip": "fader_cap_4"
+    },
+    {
+     "t": "4.2 s",
+     "for": "0.6 s",
+     "drive": "slide_6",
+     "to": "-16 mm",
+     "grip": "fader_cap_6"
+    },
+    {
+     "t": "5.4 s",
+     "for": "0.6 s",
+     "drive": "slide_8",
+     "to": "16 mm",
+     "grip": "fader_cap_8"
+    }
+   ]
+  },
+  {
+   "title": "Lean on it",
+   "duration": "5 s",
+   "expect": [
+    "design stays upright",
+    "travel of design under 5 mm"
+   ],
+   "inputs": [
+    "case_1.floor_t >= 2.4 mm"
+   ],
+   "props": {
+    "flag_c_2": null,
+    "flag_c_sharp_2": null,
+    "flag_d_2": null,
+    "flag_d_sharp_2": null,
+    "flag_e_2": null,
+    "flag_f_2": null,
+    "flag_f_sharp_2": null,
+    "flag_g_2": null,
+    "flag_g_sharp_2": null,
+    "flag_a_2": null,
+    "flag_a_sharp_2": null,
+    "flag_b_2": null,
+    "flag_c_3": null,
+    "flag_c_sharp_3": null,
+    "flag_d_3": null,
+    "flag_d_sharp_3": null,
+    "flag_e_3": null,
+    "flag_f_3": null,
+    "flag_f_sharp_3": null,
+    "flag_g_3": null,
+    "flag_g_sharp_3": null,
+    "flag_a_3": null,
+    "flag_a_sharp_3": null,
+    "flag_b_3": null,
+    "flag_c_4": null,
+    "flag_c_sharp_4": null,
+    "flag_d_4": null,
+    "flag_d_sharp_4": null,
+    "flag_e_4": null,
+    "flag_f_4": null,
+    "flag_f_sharp_4": null,
+    "flag_g_4": null,
+    "flag_g_sharp_4": null,
+    "flag_a_4": null,
+    "flag_a_sharp_4": null,
+    "flag_b_4": null,
+    "flag_c_5": null,
+    "flag_c_sharp_5": null,
+    "flag_d_5": null,
+    "flag_d_sharp_5": null,
+    "flag_e_5": null,
+    "flag_f_5": null,
+    "flag_f_sharp_5": null,
+    "flag_g_5": null,
+    "flag_g_sharp_5": null,
+    "flag_a_5": null,
+    "flag_a_sharp_5": null,
+    "flag_b_5": null,
+    "flag_c_6": null,
+    "flag_c_sharp_6": null,
+    "flag_d_6": null,
+    "flag_d_sharp_6": null,
+    "flag_e_6": null,
+    "flag_f_6": null,
+    "flag_f_sharp_6": null,
+    "flag_g_6": null,
+    "flag_g_sharp_6": null,
+    "flag_a_6": null,
+    "flag_a_sharp_6": null,
+    "flag_b_6": null,
+    "flag_c_7": null,
+    "flag_button_1": null,
+    "flag_button_2": null,
+    "flag_button_3": null,
+    "flag_button_4": null,
+    "flag_button_5": null,
+    "flag_button_6": null,
+    "flag_button_7": null,
+    "flag_button_8": null
+   },
+   "camera": {
+    "from": [
+     "-32 deg",
+     "22 deg"
+    ],
+    "at": [
+     0,
+     "-10 mm",
+     "30 mm"
+    ],
+    "span": "960 mm"
+   },
+   "readouts": [
+    {
+     "name": "Push",
+     "push": true
+    },
+    {
+     "name": "Slides",
+     "travel": "design"
+    }
+   ],
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "0.6 s",
+     "push": [
+      "design",
+      "all.xmax - 25 mm",
+      "all.ymax - 25 mm",
+      "all.zmax"
+     ],
+     "force": [
+      0,
+      0,
+      "-40 N"
+     ],
+     "button": "Press a back corner"
+    },
+    {
+     "t": "2.6 s",
+     "for": "0.5 s",
+     "push": [
+      "design",
+      0,
+      "all.ymin",
+      "9 mm"
+     ],
+     "force": [
+      0,
+      "5 N",
+      0
+     ],
+     "button": "Nudge the front"
+    }
+   ]
+  }
+ ]
+}

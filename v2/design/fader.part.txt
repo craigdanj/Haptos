@@ -1,0 +1,16 @@
+partdown 3
+part "Fader" {
+  material "Steel and plastic" (density: 3000 kg/m3)
+  color "#a9afb5"
+  bought
+  designation "Slide potentiometer, 45 mm travel, 10k linear, 15 mm lever (Bourns PTA4543-2015CPB103)"
+  sketch plan on xy { body = rect(9 mm, 60 mm) }
+  body = extrude(plan, 6.5 mm, down: true)
+  sketch slot_plan on body.start { slot = rect(2 mm, 50 mm) }
+  slot = cut(slot_plan, depth: 1.5 mm)
+  // rough: the makers' drawing shows where the legs are.
+  sketch leg_plan on body.end { legs = repeat(rect(1.2 mm, 0.8 mm), at: [[-2 mm, 28 mm], [2 mm, 28 mm], [0, -28 mm]]) }
+  legs = extrude(leg_plan, 3.2 mm)
+  frame track = place(origin: [0, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

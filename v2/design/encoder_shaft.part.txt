@@ -1,0 +1,11 @@
+partdown 3
+part "Encoder shaft" {
+  material "360 brass"
+  color "#c9ccd1"
+  // The turning part of the patch encoder. It comes with it.
+  bought
+  designation ""
+  sketch shaft_plan on xy { shaft = circle(d: 6 mm) & rect(8 mm, 8 mm, center: [0, -2.5 mm]) }
+  shaft = extrude(shaft_plan, 7.9 mm)
+  frame foot = place(origin: [0, 0, -2.85 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

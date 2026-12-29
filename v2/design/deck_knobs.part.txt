@@ -1,0 +1,52 @@
+partdown 3
+part "Knob panel" {
+  material "PLA"
+  color "#cdd3d7"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  param thick = 3 mm in 2.8..3.2 mm "Panel thickness"
+
+  sketch plate_plan on xy { outline = rect(149.76 mm, 81.5 mm, center: [135 mm, 40.75 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(149.76 mm, 2.4 mm, center: [135 mm, 1.2 mm]) }
+  // Hides the key hinges and stiffens the front edge.
+  skirt = extrude(skirt_plan, 4.5 mm, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.5 mm)
+
+  sketch boss_plan on xy(-thick) { bosses = repeat(circle(d: 8 mm), at: [[66 mm, 40 mm], [66 mm, 68 mm], [150 mm, 43 mm], [202 mm, 40 mm], [202 mm, 68 mm]]) }
+  // Screws come up from below into these, so none show on top.
+  bosses = extrude(boss_plan, 3.5 mm, down: true)
+  inserts = hole(bosses.end, at: [[66 mm, -40 mm], [66 mm, -68 mm], [150 mm, -43 mm], [202 mm, -40 mm], [202 mm, -68 mm]], d: 4 mm, depth: 5.2 mm)
+
+  sketch rib_plan on xy(-thick) { ribs = rect(73 mm, 3 mm, center: [108 mm, 43 mm]) + rect(41 mm, 3 mm, center: [176 mm, 43 mm]) }
+  // Stiffen the panel for a leaning hand.
+  ribs = extrude(rib_plan, 6 mm, down: true)
+  knob_holes = hole(plate.start, at: [[111 mm, 56 mm], [137 mm, 56 mm], [163 mm, 56 mm], [189 mm, 56 mm], [111 mm, 30 mm], [137 mm, 30 mm], [163 mm, 30 mm], [189 mm, 30 mm]], d: 7.3 mm)
+  sketch mark_plan on plate.start { ticks = repeat(turn(spin(rect(1.4 mm, 0.7 mm, center: [10.2 mm, 0]), count: 3, step: 135 deg), -45 deg), at: [[111 mm, 56 mm], [137 mm, 56 mm], [163 mm, 56 mm], [189 mm, 56 mm], [111 mm, 30 mm], [137 mm, 30 mm], [163 mm, 30 mm], [189 mm, 30 mm]]) }
+  // Low, middle and high.
+  marks = cut(mark_plan, depth: 0.4 mm)
+  color marks.floor "#8b949b"
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_mouths = axis(inserts, at: bosses.end)
+  frame p0 = place(origin: [111 mm, 56 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k0 = place(origin: [111 mm, 56 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p1 = place(origin: [137 mm, 56 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k1 = place(origin: [137 mm, 56 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p2 = place(origin: [163 mm, 56 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k2 = place(origin: [163 mm, 56 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p3 = place(origin: [189 mm, 56 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k3 = place(origin: [189 mm, 56 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p4 = place(origin: [111 mm, 30 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k4 = place(origin: [111 mm, 30 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p5 = place(origin: [137 mm, 30 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k5 = place(origin: [137 mm, 30 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p6 = place(origin: [163 mm, 30 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k6 = place(origin: [163 mm, 30 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame p7 = place(origin: [189 mm, 30 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame k7 = place(origin: [189 mm, 30 mm, 0.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [0, 0])
+}

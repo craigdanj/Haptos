@@ -1,0 +1,67 @@
+partdown 3
+part "White key" {
+  material "PLA"
+  color "#f7f7f4"
+  made by print(walls: 3, infill: 20)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  // Which key of the octave: 0 to 6 are C D E F G A B, 7 is the last C.
+  param note: count = 0 in 0..7 "Note (C=0 to B=6, last C=7)"
+  param top_t = 2 mm in 1.6..2.6 mm "Top thickness"
+  param wall = 1.6 mm in 1.2..2.2 mm "Side wall"
+  param magnet_d = 4.2 mm in 3.9..5 mm "Magnet hole"
+
+  // why: these follow the white pitch of 23.5 and black slots of 12.4, as in black_key and the case modules.
+  let tail_l = [-11.3 mm, -7.9 mm, -3.2 mm, -11.3 mm, -8.907 mm, -5.55 mm, -2.193 mm, -11.3 mm][note]
+  let tail_r = [3.2 mm, 7.9 mm, 11.3 mm, 2.193 mm, 5.55 mm, 8.907 mm, 11.3 mm, 11.3 mm][note]
+  let hinge_x = [-4.7 mm, 0 mm, 4.7 mm, -5.036 mm, -1.679 mm, 1.679 mm, 5.036 mm, -4.7 mm][note]
+
+  sketch key_plan on xy(16 mm) {
+    front = rect(22.6 mm, 44.8 mm, center: [0, -107.6 mm])
+    tail = rect(tail_r - tail_l, 85.5 mm, center: [(tail_l + tail_r) / 2, -43.25 mm])
+    neck = rect(9.8 mm, 17.5 mm, center: [hinge_x, 5.75 mm])
+    outline = round(front + tail + neck, 0.45 mm)
+  }
+  // The playing surface, cut away beside the black keys.
+  body = extrude(key_plan, 11 mm)
+  // A bevel, not a round, because this face prints on the bed.
+  soft_top = chamfer(edges(body.top, body.sides), 0.6 mm)
+  // Hollow, so the key is light and springs back fast.
+  hollow = shell(open: body.bottom, wall: wall, except: [[body.top, top_t]])
+
+  sketch spine_view on yz(hinge_x - 3.5 mm) { spine = polygon([[3 mm, 16 mm], [3 mm, 25.5 mm], [-88 mm, 25.5 mm], [-80 mm, 16 mm]]) }
+  // why: without the spine and the cross wall, the key bent too far under a heavy hand.
+  spine = extrude(spine_view, 7 mm)
+  sketch cross_plan on xy(16 mm) { wall = rect(21.6 mm, 2.8 mm, center: [0, -88.1 mm]) }
+  cross_wall = extrude(cross_plan, 9.5 mm)
+
+  sketch hinge_plan on xy(12 mm) { block = rect(9.8 mm, 11 mm, center: [hinge_x, 9 mm]) }
+  // Solid block that turns on the steel rod.
+  hinge = extrude(hinge_plan, 14 mm)
+  // why: 0.4 over the 3 mm rod, since printed holes come out small.
+  rod_hole = hole(hinge.right, at: [9 mm, 17 mm], d: 3.4 mm)
+
+  // why: 45 degree face, so the hook prints with no support and seats against the case's post.
+  sketch hook_side on yz(-6 mm) {
+    leg = polygon([[-103 mm, 25.5 mm], [-103 mm, 11.4 mm], [-96.8 mm, 11.4 mm], [-96.8 mm, 13.4 mm], [-99 mm, 15.6 mm], [-99 mm, 25.5 mm]])
+  }
+  // Catches under the case's post, so the spring can't lift the key too high.
+  hook = extrude(hook_side, 12 mm)
+
+  sketch magnet_plan on xy(15 mm) { disc = circle(d: 7 mm, center: [hinge_x, -43 mm]) }
+  // Holds the magnet over its sensor.
+  magnet_post = extrude(magnet_plan, 10.5 mm)
+  magnet_hole = hole(magnet_post.start, at: [hinge_x, 43 mm], d: magnet_d, depth: 2.1 mm)
+
+  sketch spring_plan on xy(15 mm) { disc = circle(d: 7 mm, center: [hinge_x, -25 mm]) }
+  // The return spring pushes here.
+  spring_post = extrude(spring_plan, 10.5 mm)
+  sketch nub_plan on spring_post.start { nub = circle(d: 3.3 mm, center: [hinge_x, 25 mm]) }
+  // Keeps the spring centered.
+  spring_nub = extrude(nub_plan, 2.5 mm)
+
+  frame pivot = place(origin: [hinge_x, 9 mm, 17 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame magnet_seat = place(origin: [hinge_x, -43 mm, 17 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame print_bed = place(body.top, at: [0, 0])
+}

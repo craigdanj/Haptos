@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T00:51:58Z"
+ },
+ "title": "Haptos 61",
+ "units": "metric",
+ "couldInjure": true,
+ "risks": [],
+ "suggest": [
+  {
+   "title": "Try it",
+   "about": "Play a chord and ride the faders"
+  },
+  {
+   "title": "Build it",
+   "about": "Print it, wire it, put it together"
+  },
+  {
+   "title": "Lean test",
+   "about": "Does the deck hold a leaning hand?"
+  },
+  {
+   "title": "Lift test",
+   "about": "Does it sag when lifted by one end?"
+  }
+ ]
+}

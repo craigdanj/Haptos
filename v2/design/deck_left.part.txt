@@ -1,0 +1,32 @@
+partdown 3
+part "Left deck panel" {
+  material "PLA"
+  color "#cdd3d7"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  param thick = 3 mm in 2.8..3.2 mm "Panel thickness"
+
+  sketch plate_plan on xy { outline = rect(153.76 mm, 81.5 mm, center: [-349 mm, 40.75 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(153.76 mm, 2.4 mm, center: [-349 mm, 1.2 mm]) }
+  // Hides the key hinges and stiffens the front edge.
+  skirt = extrude(skirt_plan, 4.5 mm, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.5 mm)
+
+  sketch boss_plan on xy(-thick) { bosses = repeat(circle(d: 8 mm), at: [[-415 mm, 40 mm], [-415 mm, 68 mm], [-347 mm, 40 mm], [-347 mm, 68 mm], [-280 mm, 40 mm], [-280 mm, 68 mm]]) }
+  // Screws come up from below into these, so none show on top.
+  bosses = extrude(boss_plan, 3.5 mm, down: true)
+  inserts = hole(bosses.end, at: [[-415 mm, -40 mm], [-415 mm, -68 mm], [-347 mm, -40 mm], [-347 mm, -68 mm], [-280 mm, -40 mm], [-280 mm, -68 mm]], d: 4 mm, depth: 5.2 mm)
+
+  sketch name_plan on plate.start { word = text("HAPTOS", height: 5 mm, font: bold, at: [-411 mm, 8 mm]) }
+  // Engraved. Fill it with paint, or leave it as a shadow.
+  name = cut(name_plan, depth: 0.4 mm)
+  color name.floor "#8b949b"
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_mouths = axis(inserts, at: bosses.end)
+  frame print_bed = place(plate.start, at: [0, 0])
+}

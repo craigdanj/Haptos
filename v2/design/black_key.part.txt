@@ -1,0 +1,51 @@
+partdown 3
+part "Black key" {
+  material "PLA"
+  color "#1f2023"
+  made by print(walls: 3, infill: 20, supports: true)
+  or made by print(process: "SLS"), material "PA12"
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param width = 11 mm in 9.5..11.2 mm "Width"
+  param top_z = 37.5 mm in 35..39 mm "Top above the case floor"
+  param magnet_d = 4.2 mm in 3.9..5 mm "Magnet hole"
+
+  sketch side_view on yz(-width / 2) {
+    outline = polygon([[-84 mm, 16 mm], [-84 mm, 27 mm], [-79 mm, top_z], [-2 mm, top_z], [-2 mm, 16 mm]], corner: [0, 2 mm, 3 mm, 0, 0])
+  }
+  // The key, with a sloped front for the finger.
+  body = extrude(side_view, width)
+  // Softens the long edges.
+  soft_top = chamfer(edges(body.side(edge[2]), body.start + body.end), 1.4 mm)
+
+  sketch cavity_plan on xy(27.5 mm) { pocket = rect(8 mm, 76.4 mm, center: [0, -43.2 mm]) }
+  // Room for the case's post, the magnet and the spring.
+  cavity = cut(cavity_plan, depth: 14 mm)
+
+  sketch hinge_plan on xy(12 mm) { block = rect(9.8 mm, 20.5 mm, center: [0, 4.25 mm]) }
+  // Solid block that turns on the steel rod.
+  hinge = extrude(hinge_plan, 15 mm)
+  rod_hole = hole(hinge.right, at: [9 mm, 17 mm], d: 3.4 mm)
+
+  sketch hook_side on yz(-3.5 mm) {
+    leg = polygon([[-84 mm, 20 mm], [-84 mm, 12.6 mm], [-79.2 mm, 12.6 mm], [-79.2 mm, 14.6 mm], [-81.4 mm, 16.8 mm], [-81.4 mm, 20 mm]])
+  }
+  // Catches under the case's post, so the spring can't lift the key too high.
+  hook = extrude(hook_side, 7 mm)
+
+  // why: 1 mm higher than in the white key, because black keys turn further.
+  sketch magnet_plan on xy(16 mm) { disc = circle(d: 7 mm, center: [0, -43 mm]) }
+  magnet_post = extrude(magnet_plan, 12 mm)
+  magnet_hole = hole(magnet_post.start, at: [0, 43 mm], d: magnet_d, depth: 2.1 mm)
+
+  // why: nearer the hinge than in a white key, so both feel alike with the same spring.
+  sketch spring_plan on xy(15 mm) { disc = circle(d: 7 mm, center: [0, -13 mm]) }
+  // The return spring pushes here.
+  spring_post = extrude(spring_plan, 13 mm)
+  sketch nub_plan on spring_post.start { nub = circle(d: 3.3 mm, center: [0, 13 mm]) }
+  spring_nub = extrude(nub_plan, 2.5 mm)
+
+  frame pivot = place(origin: [0, 9 mm, 17 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame magnet_seat = place(origin: [0, -43 mm, 18 mm], z: [0, 0, -1], x: [1, 0, 0])
+  frame print_bed = place(body.top, at: [0, 0])
+}

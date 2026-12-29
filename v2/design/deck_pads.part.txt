@@ -1,0 +1,37 @@
+partdown 3
+part "Pad panel" {
+  material "PLA"
+  color "#cdd3d7"
+  made by print(walls: 4, infill: 40)
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  param thick = 3 mm in 2.8..3.2 mm "Panel thickness"
+
+  sketch plate_plan on xy { outline = rect(215.76 mm, 81.5 mm, center: [318 mm, 40.75 mm]) }
+  // The face you see is the top, and it prints on the bed.
+  plate = extrude(plate_plan, thick, down: true)
+  sketch skirt_plan on xy(-thick) { skirt = rect(215.76 mm, 2.4 mm, center: [318 mm, 1.2 mm]) }
+  // Hides the key hinges and stiffens the front edge.
+  skirt = extrude(skirt_plan, 4.5 mm, down: true)
+  soft_edge = chamfer(edges(plate.start, plate.sides), 0.5 mm)
+
+  sketch boss_plan on xy(-thick) { bosses = repeat(circle(d: 8 mm), at: [[214.5 mm, 40 mm], [214.5 mm, 68 mm], [338.5 mm, 40 mm], [338.5 mm, 68 mm], [415 mm, 40 mm], [415 mm, 68 mm]]) }
+  // Screws come up from below into these, so none show on top.
+  bosses = extrude(boss_plan, 3.5 mm, down: true)
+  inserts = hole(bosses.end, at: [[214.5 mm, -40 mm], [214.5 mm, -68 mm], [338.5 mm, -40 mm], [338.5 mm, -68 mm], [415 mm, -40 mm], [415 mm, -68 mm]], d: 4 mm, depth: 5.2 mm)
+
+  sketch window_plan on plate.start { windows = repeat(rect(20.8 mm, 20.8 mm, corner: 1.2 mm), at: [[237.5 mm, 56 mm], [263.5 mm, 56 mm], [289.5 mm, 56 mm], [315.5 mm, 56 mm], [237.5 mm, 30 mm], [263.5 mm, 30 mm], [289.5 mm, 30 mm], [315.5 mm, 30 mm]]) }
+  // The eight button caps sit down in these, like a drum pad.
+  windows = cut(window_plan)
+  sketch tray_boss_plan on xy(-thick) { bosses = repeat(circle(d: 6.8 mm), at: [[223.5 mm, 30 mm], [223.5 mm, 56 mm], [329.5 mm, 30 mm], [329.5 mm, 56 mm], [250.5 mm, 43 mm], [276.5 mm, 43 mm], [302.5 mm, 43 mm]]) }
+  // The button tray screws onto these.
+  tray_bosses = extrude(tray_boss_plan, 2.6 mm, down: true)
+  tray_inserts = hole(tray_bosses.end, at: [[223.5 mm, -30 mm], [223.5 mm, -56 mm], [329.5 mm, -30 mm], [329.5 mm, -56 mm], [250.5 mm, -43 mm], [276.5 mm, -43 mm], [302.5 mm, -43 mm]], d: 4 mm, depth: 4.4 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_mouths = axis(inserts, at: bosses.end)
+  frame tray_mouths = axis(tray_inserts, at: tray_bosses.end)
+  frame tray_seat = place(origin: [276.5 mm, 43 mm, -thick], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plate.start, at: [0, 0])
+}

@@ -1,0 +1,58 @@
+{
+ "title": "Fist on a key",
+ "format": "5.160",
+ "target": 2,
+ "maxDeflection": "3 mm",
+ "body": "c_4",
+ "inputs": [
+  "80 N",
+  "c_4.top_t",
+  "c_4.wall"
+ ],
+ "partMaterial": "PLA",
+ "madeFor": {
+  "loads": "source=d7udz9p2166136261;axis=z;parts=155qd,2,1 2hyzw,8,0 2ny1c,1,0 3ok7m,1,0 49k5b,61,2 4oru5,1,0 5rywu,61,2 7i8oy,1,1 7vwiv,1,0 858bz,8,0 8q7hv,25,1 by65e,16,0 cbcwa,1,0 cie9w,20,0 d1zm9,40,0 e36qo,1,0 ezkw0,2,0 fy6ss,2,0 g22ax,8,0 g9wi4,1,0 h9ag5,4,0 hmkbk,5,0 k22pa,1,0 kuvm3,1,0 modrc,4,0 o6dv3,1,0 o7gsz,1,1 p5r7i,8,0 qh2ai,8,0 qmfl0,61,0 r6zl9,1,0 svb0b,1,1 syq3g,1,0 tjf2x,1,0 ui0ig,8,0 uz0ta,12,0 vlzgr,8,0 wi3sj,44,0 xp6os,1,0 y4vev,8,0 ydw5d,35,2 yhboe,12,0 yokdm,1,0;155qd:contact=-11.3,11.3,-11.3,11.3 -130,14.5,7.5,10.5 11.4,27,15.5,18.5;49k5b:contact=-11.3,11.3,-7.2,6.9,-2.2,11.3 -130,14.5,-27.5,-15.5,-22.5,-10.5 11.4,27,11.4,11.4,14.9,14.9;5rywu:contact=-11.3,11.3,-6.7,7.4,-2.7,11.3 -130,14.5,-45,-45,-41,-41 11.4,27,15,16,17,18;7i8oy:contact=-11.3,11.3,-11.3,11.3 -130,14.5,-130,14.5 11.4,27,11.4,27;8q7hv:contact=-11.3,11.3,3.9,11.3 -130,14.5,-84,14.5 11.4,27,12,27;o7gsz:contact=-11.3,11.3,-11.3,-11.3 -130,14.5,-130,14.5 11.4,27,11.4,27;svb0b:contact=-11.3,11.3,-11.3,11.3 -130,14.5,0,14.5 11.4,27,26.4,27;ydw5d:contact=-11.3,11.3,-11.3,11.3,-11.3,11.3 -130,14.5,-130,-130,14.5,14.5 11.4,27,11.4,11.4,27,27;7i8oy:material=PLA;80 N @  @ 80=80;c_4.top_t @ c_4.top_t:mm1:2 @ c_4.top_t=2;c_4.wall @ c_4.wall:mm1:1.6 @ c_4.wall=1.6;7i8oy:layout=35200,0,70.5,-26.1,21,22.6,144.5,15.6;#=d6bg5n",
+  "touches": "0=1;0:7i8oy=1;1=1;1:7i8oy=1;2=1;2:7i8oy=1",
+  "strength": "formed=",
+  "answer": "source=d7udz9p2166136261;axis=z;solid=2131259957;strength=1322607057;up=[0,0,1];asked=199663155;seconds=7",
+  "edges": "fjqm11=y -57~-51 -80~-43 near max:-43 min:-80;oiyw69=x 0~0 -10.7~10.7 middle min0:2.6 min:-10.7,y -90~-90 -129.4~13.9 near min0:-85.8 min:-129.4,z 27~27 27~27 near min:27 min:27|soft_top concave [0,0,1] from [2.6,-85.8,26.4] to [3.65,-84.75,27] 0t7z-e7qj-90-0a7o-g5av-@q1ts;1pyrazr=x -2~-2 -9.7~9.7 near min:-9.7 max:9.7,y -123~-123 -128.4~-89.5 near min:-128.4 min0:-103,z 25~25 25~25 near min:25 min:25|hook flat [0,-1,0] from [-6,-103,11.4] to [6,-103,25] 0t7z-lpm3-100-@v0bv"
+ },
+ "partBox": [
+  [-11.3,-130,11.4],
+  [11.3,14.5,27]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "clamps": [
+  {
+   "name": "Middle post",
+   "faces": [
+    "spine flat [0,0,-1] from [-8.2,-80,16] to [-1.2,-43,16] 0t7z-nq4e-93-xenr-cqct-@8r8t"
+   ],
+   "between": {
+    "y": ["-57 mm","-51 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Fist",
+   "faces": [
+    "body flat [0,0,1] from [-10.7,-129.4,27] to [10.7,13.9,27] 0t7z-lpm3-71-@c1ly"
+   ],
+   "spot": [0,"-90 mm","27 mm"],
+   "force": [0,0,"-80 N"],
+   "supports": false
+  },
+  {
+   "name": "Front post",
+   "faces": [
+    "hollow flat [0,0,-1] from [-9.7,-128.4,25] to [9.7,-89.5,25] 0t7z-em1k-94-amjx-mysw-@8qae"
+   ],
+   "spot": ["-2 mm","-123 mm","25 mm"],
+   "force": [0,0,"41.8882241 N"],
+   "supports": true
+  }
+ ]
+}

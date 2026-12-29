@@ -1,0 +1,29 @@
+partdown 3
+part "End cap" {
+  material "PLA"
+  color "#e9ecee"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  param thick = 6.5 mm in 5..10 mm "Thickness"
+
+  // One straight line from front to back: the whole keyboard is this wedge.
+  sketch side_view on yz(-426 mm - thick) {
+    outline = polygon([[-136 mm, 0], [81 mm, 0], [81 mm, 45.1 mm], [-136 mm, 20.7 mm]], corner: [3 mm, 2 mm, 3 mm, 7 mm])
+  }
+  body = extrude(side_view, thick)
+  // A bevel, not a round, because this face prints on the bed.
+  soft_edge = chamfer(edges(body.start, body.sides), 1.2 mm)
+
+  sketch lug_view on yz(-426.5 mm) { lugs = repeat(rect(8 mm, 6.8 mm), at: [[-62 mm, 6.2 mm], [55 mm, 6.2 mm]]) }
+  // Reach into the case and take a screw from below.
+  lugs = extrude(lug_view, 12 mm)
+  sketch peg_view on yz(-426.5 mm) { pegs = repeat(circle(d: 5 mm), at: [[-118 mm, 8 mm], [70 mm, 30 mm]]) }
+  pegs = extrude(peg_view, 3.3 mm)
+  inserts = hole(lugs.bottom, at: [[-418.5 mm, 62 mm], [-418.5 mm, -55 mm]], d: 4 mm, depth: 5.4 mm)
+
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_mouths = axis(inserts, at: lugs.bottom)
+  frame print_bed = place(body.start, at: [0, 0])
+}

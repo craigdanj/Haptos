@@ -1,0 +1,21 @@
+partdown 3
+part "Teensy 4.0" {
+  material "FR4" (density: 1850 kg/m3)
+  color "#1d6b4f"
+  bought
+  designation "PJRC Teensy 4.0 (Arduino compatible, USB MIDI)"
+  sketch header_plan on xy { headers = repeat(rect(2.5 mm, 35 mm), at: [[-7.62 mm, 0], [7.62 mm, 0]]) }
+  headers = extrude(header_plan, 2.5 mm)
+  color headers "#26262a"
+  sketch board_plan on xy(2.5 mm) { board = rect(17.8 mm, 35.6 mm) }
+  board = extrude(board_plan, 1.6 mm)
+  sketch chip_plan on board.end { chip = rect(10 mm, 10 mm) }
+  chip = extrude(chip_plan, 1.2 mm)
+  color chip "#26262a"
+  sketch usb_plan on board.end { usb = rect(7.5 mm, 5.6 mm, center: [0, 15.6 mm]) }
+  usb = extrude(usb_plan, 2.7 mm)
+  color usb "#c9ccd1"
+  sketch reset_plan on board.end { reset = rect(3 mm, 4 mm, center: [0, -13 mm]) }
+  reset = extrude(reset_plan, 1.8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

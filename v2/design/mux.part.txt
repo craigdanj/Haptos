@@ -1,0 +1,16 @@
+partdown 3
+part "Multiplexer board" {
+  material "FR4" (density: 1850 kg/m3)
+  color "#8c2f39"
+  bought
+  designation "CD74HC4067 16-channel analog multiplexer breakout"
+  sketch header_plan on xy { headers = repeat(rect(40 mm, 2.5 mm), at: [[0, -7.6 mm], [0, 7.6 mm]]) }
+  headers = extrude(header_plan, 2.5 mm)
+  color headers "#26262a"
+  sketch board_plan on xy(2.5 mm) { board = rect(40.6 mm, 17.8 mm) }
+  board = extrude(board_plan, 1.6 mm)
+  sketch chip_plan on board.end { chip = rect(8.2 mm, 5.3 mm) }
+  chip = extrude(chip_plan, 1.8 mm)
+  color chip "#26262a"
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,24 @@
+partdown 3
+part "Button cap" {
+  material "PLA"
+  color "#f7f8f8"
+  made by print(walls: 2, infill: 40, layer: 0.12 mm)
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param size = 20 mm in 19..20.2 mm "Cap size"
+  // rough: the two prongs of a Kailh Choc v1 cap, from memory. Test one print in a switch first.
+  param prong = 1.2 mm in 1..1.35 mm "Prong thickness"
+
+  // Its foot is 0.8 above the deck's face.
+  sketch plan on xy { outline = rect(size, size, corner: 1.6 mm) }
+  body = extrude(plan, 4 mm)
+  soft_top = chamfer(edges(body.end, body.sides), 0.6 mm)
+  sketch hollow_plan on body.start { room = rect(size - 1.6 mm, size - 1.6 mm, corner: 0.8 mm) }
+  // Slides down round the switch.
+  hollow = cut(hollow_plan, depth: 2.4 mm)
+  sketch prong_plan on xy(2.5 mm) { prongs = repeat(rect(prong, 3 mm), at: [[-2.85 mm, 0], [2.85 mm, 0]]) }
+  // Push into the switch's two slots.
+  prongs = extrude(prong_plan, 3 mm, down: true)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(body.end, at: [0, 0])
+}

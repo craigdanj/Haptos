@@ -1,0 +1,13 @@
+partdown 3
+part "Hinge rod" {
+  material "304 stainless"
+  color "#b9bdc2"
+  bought
+  designation "Steel rod 3 mm x {long:mm} (cut from 500 mm)"
+  or made by saw then grind
+  param long = 425 mm in 420..425 mm "Length"
+  sketch end_view on xy { disc = circle(d: 3 mm) }
+  rod = extrude(end_view, long)
+  soft_ends = chamfer(edges(rod.start + rod.end), 0.4 mm)
+  frame end = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

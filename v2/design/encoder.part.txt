@@ -1,0 +1,16 @@
+partdown 3
+part "Patch encoder" {
+  material "Brass and plastic" (density: 3000 kg/m3)
+  color "#8f959c"
+  bought
+  designation "EC11 rotary encoder with push switch, 15 mm D shaft, M7 nut"
+  sketch box_plan on xy { box = rect(12.4 mm, 13.4 mm) }
+  box = extrude(box_plan, 6.5 mm, down: true)
+  sketch bush_plan on xy { bush = circle(d: 6.9 mm) }
+  bush = extrude(bush_plan, 7 mm)
+  sketch nut_plan on xy(3 mm) { nut = ngon(6, across: 10 mm) }
+  nut = extrude(nut_plan, 2 mm)
+  sketch leg_plan on box.end { legs = repeat(rect(1 mm, 0.6 mm), at: [[-2.5 mm, -6 mm], [0, -6 mm], [2.5 mm, -6 mm], [-2.5 mm, 6 mm], [2.5 mm, 6 mm]]) }
+  legs = extrude(leg_plan, 3.5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

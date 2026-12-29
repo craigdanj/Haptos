@@ -1,0 +1,22 @@
+partdown 3
+part "Button switch" {
+  material "PA66" (density: 1140 kg/m3)
+  color "#dfe3e6"
+  bought
+  designation "Kailh Choc v1 (PG1350) low-profile switch, linear red"
+  // rough: heights are from memory. Measure one before printing the caps and tray.
+  sketch low_plan on xy { low = rect(13.8 mm, 13.8 mm) }
+  lower = extrude(low_plan, 2.2 mm, down: true)
+  sketch flange_plan on xy { flange = rect(15 mm, 15 mm, corner: 0.5 mm) }
+  flange = extrude(flange_plan, 0.8 mm)
+  sketch upper_plan on xy(0.8 mm) { upper = rect(13.6 mm, 13.6 mm, corner: 1 mm) }
+  upper = extrude(upper_plan, 2 mm)
+  sketch well_plan on upper.end { well = rect(11.2 mm, 5.6 mm) }
+  well = cut(well_plan, depth: 4 mm)
+  sketch pin_plan on lower.end { pins = repeat(circle(d: 1.2 mm), at: [[0, -5.9 mm], [5 mm, -3.8 mm]]) + circle(d: 3.4 mm) }
+  pins = extrude(pin_plan, 3 mm)
+  color pins "#c9ccd1"
+  // The cap's foot is here.
+  frame cap = place(origin: [0, 0, 3.8 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

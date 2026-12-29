@@ -1,0 +1,28 @@
+partdown 3
+part "Fader cap" {
+  material "PLA"
+  color "#f7f8f8"
+  made by print(walls: 3, infill: 40, layer: 0.12 mm)
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param width = 12 mm in 10..14 mm "Width"
+  // rough: for a flat 4 x 1.2 mm metal lever. Measure yours.
+  param lever_w = 4.1 mm in 3.9..5.2 mm "Lever slot length"
+  param lever_t = 1.35 mm in 0.9..1.6 mm "Lever slot width"
+
+  // Dished, so a fingertip settles in it.
+  sketch side_view on yz(-width / 2) {
+    outline = path([-10.5 mm, 0], line([10.5 mm, 0]), line([8.5 mm, 12.5 mm]), line([7 mm, 12.5 mm]), arc([-7 mm, 12.5 mm], through: [0, 9.6 mm]), line([-8.5 mm, 12.5 mm]))
+  }
+  body = extrude(side_view, width)
+  soft_ends = chamfer(edges(body.start + body.end), 0.6 mm)
+  sketch line_view on yz { line = rect(1.4 mm, 30 mm, center: [0, 24.2 mm]) }
+  // Marks the fader's place.
+  line = cut(line_view)
+  color line.walls "#ff6a1f"
+  sketch lever_plan on xy(7.4 mm) { slot = rect(lever_t, lever_w) }
+  // Grips the lever.
+  lever_slot = cut(lever_plan, depth: 8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(body.bottom, at: [0, 0])
+}

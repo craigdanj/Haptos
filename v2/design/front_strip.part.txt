@@ -1,0 +1,13 @@
+partdown 3
+part "Front strip" {
+  material "6061-T6"
+  color "#d5d9dc"
+  bought
+  designation "Aluminum flat bar 15 x 2 mm, brushed, cut to {long:mm}"
+  or made by saw then grind
+  param long = 851.6 mm in 845..851.8 mm "Length"
+  sketch front_view on xz { bar = rect(long, 15 mm) }
+  // One piece across the whole front, so no case seam shows there.
+  bar = extrude(front_view, 2 mm)
+  frame back = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

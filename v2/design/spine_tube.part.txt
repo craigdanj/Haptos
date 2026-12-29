@@ -1,0 +1,12 @@
+partdown 3
+part "Spine tube" {
+  material "6061-T6"
+  color "#b9bdc2"
+  bought
+  designation "Aluminum square tube 15 x 15 x 1.5 mm, cut to {long:mm}"
+  or made by saw then grind
+  param long = 851 mm in 845..851.5 mm "Length"
+  sketch end_view on yz(-long / 2) { ring = rect(15 mm, 15 mm) - rect(12 mm, 12 mm) }
+  tube = extrude(end_view, long)
+  frame mid = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

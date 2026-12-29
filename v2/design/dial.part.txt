@@ -1,0 +1,34 @@
+partdown 3
+part "Patch dial" {
+  material "PLA"
+  color "#ff6a1f"
+  made by print(walls: 3, infill: 30, layer: 0.12 mm)
+  or made by turn then mill, material "6061-T6"
+  or made by print(process: "SLA"), material "Tough resin" (density: 1150 kg/m3)
+
+  param dia = 30 mm in 15..32 mm "Diameter"
+  param tall = 14.6 mm in 12.8..20 mm "Height"
+  param bore = 6.1 mm in 5.9..6.4 mm "Shaft hole"
+  // The encoder has a D-shaped shaft.
+  param flat = 1.6 mm in 1.4..5 mm "Flat, from the center"
+  param flutes: count = 56 in 12..60 "Grip flutes"
+
+  sketch plan on xy { outline = circle(d: dia) - spin(circle(d: 1.1 mm, center: [dia / 2 + 0.25 mm, 0]), count: flutes) }
+  body = extrude(plan, tall - 1 mm)
+  sketch crown_plan on xy(tall - 1.01 mm) { crown = circle(d: dia - 0.8 mm) }
+  // A plain rim above the fine grip.
+  crown = extrude(crown_plan, 1.01 mm)
+  soft_top = chamfer(edges(crown.end, crown.sides), 0.5 mm)
+  sketch nut_plan on body.start { room = circle(d: 12.6 mm) }
+  // Clears the nut on the deck.
+  nut_room = cut(nut_plan, depth: 4 mm)
+  sketch bore_plan on xy(tall - 1.9 mm) { shaft = circle(d: bore) & rect(20 mm, 20 mm, center: [0, flat - 10 mm]) }
+  shaft_hole = cut(bore_plan, depth: tall)
+  sketch line_plan on crown.end { line = rect(1.4 mm, dia / 2 - 1.5 mm, center: [0, dia / 4 + 0.75 mm]) }
+  // Engraved pointer, to fill with paint.
+  pointer = cut(line_plan, depth: 0.5 mm)
+  color pointer.floor "#ffffff"
+
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(crown.end, at: [0, 0])
+}
